@@ -61,6 +61,7 @@ Notable changes to Dockyard. Newest first.
 
 ### Fixed
 
+- Unpin from the dock's app menu works again. The item decided whether it was an unpin by also checking that the menu was open, but the menu is already closed when the click runs, so the click took the pin branch and nothing happened. The unpin also saves the new list from the setting instead of the model, which may not have applied the removal yet.
 - A category that holds sub-menus now lists every app it contains: the child models are flattened, so Wine shows AnyDesk (Wine > Programs > AnyDesk) and Games shows its sub-groups' games instead of a dead row per sub-menu that closed the launcher when clicked.
 - The app launcher no longer freezes the desktop when a category is opened. Apps created before their row had been laid out were given a negative cell width (the row was still 0 px wide), so the flow relaid them out forever. The cell width now comes from the scroll view and is never below 1 px, the content width no longer depends on the scrollbar, and a category's match count is no longer recomputed during a layout pass.
 - Right-clicking a pinned app, setup card or recent file's Open button on the dashboard no longer also runs its left-click action.
