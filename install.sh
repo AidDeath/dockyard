@@ -3,6 +3,9 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
+# Compile po/*.po into the package's translations/ so the applet ships translated.
+./build-translations.sh
+
 if kpackagetool6 -t Plasma/Applet -s dev.aryan.dock >/dev/null 2>&1; then
     kpackagetool6 -t Plasma/Applet -u package
 else

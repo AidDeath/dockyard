@@ -1,7 +1,9 @@
 #!/bin/sh
 # Builds dockyard.plasmoid, the package to upload to store.kde.org.
 set -e
-cd "$(dirname "$0")/package"
+cd "$(dirname "$0")"
+./build-translations.sh
+cd package
 rm -f ../dockyard.plasmoid
 python3 - <<'PY'
 import os, zipfile

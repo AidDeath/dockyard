@@ -1,0 +1,2700 @@
+# Russian translations for Dockyard package.
+# Copyright (C) 2026 Dockyard contributors
+# This file is distributed under the same license as the Dockyard package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Dockyard 0.2.0\n"
+"Report-Msgid-Bugs-To: https://github.com/aryansoni57/dockyard/issues\n"
+"POT-Creation-Date: 2026-12-14 12:34+0300\n"
+"PO-Revision-Date: 2026-12-14 12:34+0300\n"
+"Last-Translator: AidDeath <aiddeath@users.noreply.github.com>\n"
+"Language-Team: Russian <kde-i18n-doc@kde.org>\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: package/contents/ui/components/NotificationCard.qml:42
+#: package/contents/ui/modules/CalendarModule.qml:50
+msgid "now"
+msgstr "сейчас"
+
+#: package/contents/ui/components/NotificationCard.qml:44
+msgid "%1 min"
+msgstr "%1 мин"
+
+#: package/contents/ui/components/NotificationCard.qml:46
+msgid "%1 h"
+msgstr "%1 ч"
+
+#: package/contents/ui/components/NotificationCard.qml:119
+#: package/contents/ui/components/QuickSettingsFlyout.qml:585
+#: package/contents/ui/launcher/DashboardPanel.qml:198
+#: package/contents/ui/launcher/DashboardPanel.qml:272
+#: package/contents/ui/launcher/DashboardPanel.qml:1615
+#: package/contents/ui/modules/JobsModule.qml:97
+msgid "Open"
+msgstr "Открыть"
+
+#: package/contents/ui/components/NotificationCard.qml:129
+#: package/contents/ui/popups/ClipboardPanel.qml:162
+msgid "Copy"
+msgstr "Копировать"
+
+#: package/contents/ui/components/NotificationCard.qml:139
+msgid "Configure %1 Notifications…"
+msgstr "Настроить уведомления %1…"
+
+#: package/contents/ui/components/NotificationCard.qml:139
+#: package/contents/ui/modules/NotificationsModule.qml:97
+msgid "Configure Notifications…"
+msgstr "Настроить уведомления…"
+
+#: package/contents/ui/components/NotificationCard.qml:146
+#: package/contents/ui/modules/JobsModule.qml:158
+#: package/contents/ui/popups/JobsPanel.qml:134
+msgid "Dismiss"
+msgstr "Скрыть"
+
+#: package/contents/ui/components/NotificationCard.qml:146
+msgid "Remove from History"
+msgstr "Удалить из истории"
+
+#: package/contents/ui/components/NotificationCard.qml:249
+msgid "Notification"
+msgstr "Уведомление"
+
+#: package/contents/ui/components/NotificationCard.qml:264
+#: package/contents/ui/modules/AppsModule.qml:650
+msgid "Close"
+msgstr "Закрыть"
+
+#: package/contents/ui/components/NotificationCard.qml:337
+msgid "Reply"
+msgstr "Ответить"
+
+#: package/contents/ui/components/NotificationCard.qml:342
+msgid "Send"
+msgstr "Отправить"
+
+#: package/contents/ui/components/PowerFlyout.qml:48
+msgid "Power Save"
+msgstr "Экономия энергии"
+
+#: package/contents/ui/components/PowerFlyout.qml:49
+msgid "Balanced"
+msgstr "Сбалансированный"
+
+#: package/contents/ui/components/PowerFlyout.qml:50
+msgid "Performance"
+msgstr "Производительность"
+
+#: package/contents/ui/components/PowerFlyout.qml:55
+msgid "Charging"
+msgstr "Зарядка"
+
+#: package/contents/ui/components/PowerFlyout.qml:55
+msgid "Fully Charged"
+msgstr "Заряжено"
+
+#: package/contents/ui/components/PowerFlyout.qml:55
+msgid "Discharging"
+msgstr "Разряжается"
+
+#: package/contents/ui/components/PowerFlyout.qml:140
+msgid "Power Profile"
+msgstr "Профиль питания"
+
+#: package/contents/ui/components/PowerFlyout.qml:211
+#: package/contents/ui/configOptions.qml:192
+#: package/contents/ui/configWidgets.qml:258 package/contents/ui/main.qml:1740
+#: package/contents/ui/popups/GalleryPanel.qml:41
+msgid "Battery"
+msgstr "Батарея"
+
+#: package/contents/ui/components/PowerFlyout.qml:247
+msgid "Battery Health:"
+msgstr "Состояние батареи:"
+
+#: package/contents/ui/components/PowerFlyout.qml:267
+#: package/contents/ui/popups/AudioPanel.qml:228
+msgid "Devices"
+msgstr "Устройства"
+
+#: package/contents/ui/components/PowerFlyout.qml:334
+msgid "Configure…"
+msgstr "Настроить…"
+
+#: package/contents/ui/components/QuickSettingsFlyout.qml:62
+msgid "Open, nearby devices can find you"
+msgstr "Открыто, устройства поблизости могут вас найти"
+
+#: package/contents/ui/components/QuickSettingsFlyout.qml:62
+#: package/contents/ui/components/QuickSettingsFlyout.qml:66
+#: package/contents/ui/components/QuickSettingsFlyout.qml:68
+#: package/contents/ui/components/QuickSettingsFlyout.qml:70
+#: package/contents/ui/components/QuickSettingsFlyout.qml:72
+msgid "Off"
+msgstr "Выкл."
+
+#: package/contents/ui/components/QuickSettingsFlyout.qml:66
+msgid "Not connected"
+msgstr "Не подключено"
+
+#: package/contents/ui/components/QuickSettingsFlyout.qml:68
+#: package/contents/ui/components/QuickSettingsFlyout.qml:70
+#: package/contents/ui/components/QuickSettingsFlyout.qml:72
+msgid "On"
+msgstr "Вкл."
+
+#: package/contents/ui/components/QuickSettingsFlyout.qml:69
+#: package/contents/ui/configOptions.qml:74
+#: package/contents/ui/configWidgets.qml:283 package/contents/ui/main.qml:1644
+#: package/contents/ui/modules/NotificationsModule.qml:67
+#: package/contents/ui/popups/GalleryPanel.qml:60
+#: package/contents/ui/popups/NotificationsPanel.qml:66
+msgid "Do Not Disturb"
+msgstr "Не беспокоить"
+
+#: package/contents/ui/components/QuickSettingsFlyout.qml:71
+#: package/contents/ui/configOptions.qml:75
+msgid "Night Light"
+msgstr "Ночной свет"
+
+#: package/contents/ui/components/QuickSettingsFlyout.qml:72
+msgid "Unavailable"
+msgstr "Недоступно"
+
+#: package/contents/ui/components/QuickSettingsFlyout.qml:381
+#: package/contents/ui/modules/VolumeModule.qml:90
+#: package/contents/ui/popups/AudioPanel.qml:161
+msgid "Muted"
+msgstr "Без звука"
+
+#: package/contents/ui/components/QuickSettingsFlyout.qml:420
+#: package/contents/ui/main.qml:797
+msgid "System Settings"
+msgstr "Параметры системы"
+
+#: package/contents/ui/components/QuickSettingsFlyout.qml:490
+msgid "Scanning…"
+msgstr "Сканирование…"
+
+#: package/contents/ui/components/QuickSettingsFlyout.qml:585
+#: package/contents/ui/components/QuickSettingsFlyout.qml:587
+msgid "Connected"
+msgstr "Подключено"
+
+#: package/contents/ui/components/QuickSettingsFlyout.qml:585
+msgid "Saved"
+msgstr "Сохранено"
+
+#: package/contents/ui/components/QuickSettingsFlyout.qml:585
+msgid "Secured"
+msgstr "Защищено"
+
+#: package/contents/ui/components/QuickSettingsFlyout.qml:587
+msgid "Paired"
+msgstr "Сопряжено"
+
+#: package/contents/ui/components/QuickSettingsFlyout.qml:645
+msgid "Forget"
+msgstr "Забыть"
+
+#: package/contents/ui/components/QuickSettingsFlyout.qml:655
+msgid "Disconnect"
+msgstr "Отключить"
+
+#: package/contents/ui/components/QuickSettingsFlyout.qml:655
+#: package/contents/ui/components/QuickSettingsFlyout.qml:686
+msgid "Connect"
+msgstr "Подключить"
+
+#: package/contents/ui/components/QuickSettingsFlyout.qml:679
+msgid "Password"
+msgstr "Пароль"
+
+#: package/contents/ui/components/QuickSettingsFlyout.qml:705
+msgid "Looking for networks…"
+msgstr "Поиск сетей…"
+
+#: package/contents/ui/components/QuickSettingsFlyout.qml:705
+msgid "No networks found"
+msgstr "Сети не найдены"
+
+#: package/contents/ui/components/QuickSettingsFlyout.qml:705
+msgid "Wi-Fi is off"
+msgstr "Wi-Fi выключен"
+
+#: package/contents/ui/components/QuickSettingsFlyout.qml:706
+msgid "Looking for devices…"
+msgstr "Поиск устройств…"
+
+#: package/contents/ui/components/QuickSettingsFlyout.qml:706
+msgid "No paired devices"
+msgstr "Нет сопряжённых устройств"
+
+#: package/contents/ui/components/QuickSettingsFlyout.qml:706
+msgid "Bluetooth is off"
+msgstr "Bluetooth выключен"
+
+#: package/contents/ui/components/ToggleSource.qml:258
+msgctxt "Wi-Fi connect status"
+msgid "Connecting…"
+msgstr "Подключение…"
+
+#: package/contents/ui/components/ToggleSource.qml:266
+msgctxt "Wi-Fi connect status"
+msgid "Disconnecting…"
+msgstr "Отключение…"
+
+#: package/contents/ui/components/ToggleSource.qml:277
+msgctxt "Wi-Fi connect status"
+msgid "Could not change network"
+msgstr "Не удалось сменить сеть"
+
+#: package/contents/ui/components/ToggleSource.qml:285
+msgctxt "Wi-Fi connect status"
+msgid "Wrong password"
+msgstr "Неверный пароль"
+
+#: package/contents/ui/components/ToggleSource.qml:285
+msgctxt "Wi-Fi connect status"
+msgid "Could not connect"
+msgstr "Не удалось подключиться"
+
+#: package/contents/ui/components/WeatherSource.qml:53
+#: package/contents/ui/popups/TodosPanel.qml:281
+msgid "Clear"
+msgstr "Ясно"
+
+#: package/contents/ui/components/WeatherSource.qml:54
+msgid "Mostly clear"
+msgstr "В основном ясно"
+
+#: package/contents/ui/components/WeatherSource.qml:55
+msgid "Partly cloudy"
+msgstr "Переменная облачность"
+
+#: package/contents/ui/components/WeatherSource.qml:56
+msgid "Overcast"
+msgstr "Пасмурно"
+
+#: package/contents/ui/components/WeatherSource.qml:57
+msgid "Fog"
+msgstr "Туман"
+
+#: package/contents/ui/components/WeatherSource.qml:58
+msgid "Drizzle"
+msgstr "Морось"
+
+#: package/contents/ui/components/WeatherSource.qml:59
+msgid "Rain"
+msgstr "Дождь"
+
+#: package/contents/ui/components/WeatherSource.qml:60
+msgid "Snow"
+msgstr "Снег"
+
+#: package/contents/ui/components/WeatherSource.qml:61
+msgid "Showers"
+msgstr "Ливни"
+
+#: package/contents/ui/components/WeatherSource.qml:62
+msgid "Snow showers"
+msgstr "Снегопады"
+
+#: package/contents/ui/components/WeatherSource.qml:63
+msgid "Thunderstorm"
+msgstr "Гроза"
+
+#: package/contents/ui/configAppearance.qml:37
+#: package/contents/ui/configAppearance.qml:50
+msgid "Layout"
+msgstr "Раскладка"
+
+#: package/contents/ui/configAppearance.qml:39
+msgid "Opaque dock bar"
+msgstr "Непрозрачная панель дока"
+
+#: package/contents/ui/configAppearance.qml:40
+msgid "Solid instead of frosted glass"
+msgstr "Сплошная вместо матового стекла"
+
+#: package/contents/ui/configAppearance.qml:46
+msgid "Changes the dock bar when it is a desktop widget, and switches the Glass Plasma theme to Glass (opaque) if that is your theme. Run install-all.sh once to install both."
+msgstr "Меняет панель дока, когда он размещён как виджет рабочего стола, и переключает тему Plasma «Glass» на «Glass (opaque)», если используется она. Запустите install-all.sh один раз, чтобы установить обе."
+
+#: package/contents/ui/configAppearance.qml:51
+msgid "Islands split the dock into floating pills. Right-click the dock and choose Add Separator to split a pill, drag a separator to move the gap, right-click it to remove it. In Bar mode separators show as thin dividers. Switches the Glass Plasma theme to a variant with no panel background, if Glass is your theme."
+msgstr "«Острова» делят док на отдельные плавающие капсулы. Щёлкните по доку правой кнопкой и выберите «Добавить разделитель», чтобы разделить капсулу; перетащите разделитель, чтобы сдвинуть промежуток; щёлкните по нему правой кнопкой, чтобы убрать. В режиме «Панель» разделители выглядят как тонкие линии. Переключает тему Plasma «Glass» на вариант без фона панели, если используется «Glass»."
+
+#: package/contents/ui/configAppearance.qml:53
+msgid "Bar"
+msgstr "Панель"
+
+#: package/contents/ui/configAppearance.qml:58
+msgid "Islands"
+msgstr "Острова"
+
+#: package/contents/ui/configAppearance.qml:66
+msgid "Accent"
+msgstr "Акцент"
+
+#: package/contents/ui/configAppearance.qml:68
+msgid "Theme"
+msgstr "Тема"
+
+#: package/contents/ui/configAppearance.qml:69
+msgid "Ticked: the dock uses your system's accent color and the color picker below is locked. Unticked: pick the dock's own accent color."
+msgstr "Отмечено: док использует системный цвет акцента, а выбор цвета ниже заблокирован. Не отмечено: выберите собственный цвет акцента дока."
+
+#: package/contents/ui/configAppearance.qml:71
+msgid "Sync with system theme"
+msgstr "Синхронизировать с системной темой"
+
+#: package/contents/ui/configAppearance.qml:77
+msgid "Dock surfaces"
+msgstr "Поверхности дока"
+
+#: package/contents/ui/configAppearance.qml:78
+msgid "Washes the dock's tiles, bar and islands with the accent color. Unticked keeps the plain glass; buttons and highlights still use the accent."
+msgstr "Подкрашивает плитки, панель и острова дока акцентным цветом. Без отметки остаётся обычное стекло; кнопки и выделения всё равно используют акцент."
+
+#: package/contents/ui/configAppearance.qml:80
+msgid "Tint dock with the accent"
+msgstr "Подкрашивать док акцентом"
+
+#: package/contents/ui/configAppearance.qml:86
+msgid "Accent color"
+msgstr "Цвет акцента"
+
+#: package/contents/ui/configAppearance.qml:88
+msgid "Locked while synced with the system theme."
+msgstr "Заблокировано, пока включена синхронизация с системной темой."
+
+#: package/contents/ui/configAppearance.qml:88
+msgid "Colors the dock's buttons and highlights. Reset follows your Plasma theme."
+msgstr "Задаёт цвет кнопок и выделений дока. «Сбросить» возвращает цвет темы Plasma."
+
+#: package/contents/ui/configAppearance.qml:95
+msgid "Reset"
+msgstr "Сбросить"
+
+#: package/contents/ui/configAppearance.qml:104
+msgid "Day and night look"
+msgstr "Дневной и ночной вид"
+
+#: package/contents/ui/configAppearance.qml:105
+msgid "Switches the Plasma color scheme at sunrise and sunset. The times come from the weather location, so set one in the Weather settings."
+msgstr "Переключает цветовую схему Plasma на восходе и закате. Время берётся из местоположения для погоды, поэтому укажите его в настройках «Погода»."
+
+#: package/contents/ui/configAppearance.qml:108
+msgid "Schedule:"
+msgstr "Расписание:"
+
+#: package/contents/ui/configAppearance.qml:111
+msgid "Follow sunrise and sunset"
+msgstr "По восходу и закату"
+
+#: package/contents/ui/configAppearance.qml:115
+msgid "Day:"
+msgstr "День:"
+
+#: package/contents/ui/configAppearance.qml:126
+msgid "Night:"
+msgstr "Ночь:"
+
+#: package/contents/ui/configApps.qml:21
+msgid "Default web browser"
+msgstr "Браузер по умолчанию"
+
+#: package/contents/ui/configApps.qml:22
+msgid "Default file manager"
+msgstr "Файловый менеджер по умолчанию"
+
+#: package/contents/ui/configApps.qml:23
+msgid "Default email client"
+msgstr "Почтовый клиент по умолчанию"
+
+#: package/contents/ui/configApps.qml:62
+#: package/contents/ui/configWidgets.qml:272
+msgid "Application launcher"
+msgstr "Меню приложений"
+
+#: package/contents/ui/configApps.qml:63
+msgid "Opens from the Start tile or the Meta key."
+msgstr "Открывается по плитке «Пуск» или клавише Meta."
+
+#: package/contents/ui/configApps.qml:66
+msgid "Start style:"
+msgstr "Стиль «Пуск»:"
+
+#: package/contents/ui/configApps.qml:68
+msgid "Launcher"
+msgstr "Лаунчер"
+
+#: package/contents/ui/configApps.qml:73
+msgid "Dashboard"
+msgstr "Дашборд"
+
+#: package/contents/ui/configApps.qml:79
+msgid "Show apps as:"
+msgstr "Показывать приложения:"
+
+#: package/contents/ui/configApps.qml:81
+#: package/contents/ui/configSetups.qml:17
+msgid "Grid"
+msgstr "Сеткой"
+
+#: package/contents/ui/configApps.qml:86
+msgid "List"
+msgstr "Списком"
+
+#: package/contents/ui/configApps.qml:94
+#: package/contents/ui/configWidgets.qml:273
+#: package/contents/ui/popups/GalleryPanel.qml:50
+msgid "Pinned apps"
+msgstr "Закреплённые приложения"
+
+#: package/contents/ui/configApps.qml:95
+msgid "Apps on the dock. Running apps get a dot underneath. Pins stay in step with the launcher's pinned apps."
+msgstr "Приложения в доке. У запущенных под значком точка. Закреплённые синхронизируются с закреплёнными в меню."
+
+#: package/contents/ui/configApps.qml:98
+msgid "Follow the Task Manager's pinned apps"
+msgstr "Как в закреплённых Диспетчера задач"
+
+#: package/contents/ui/configApps.qml:103
+msgid "Uses the first Task Manager in your panels. Falls back to your own list when there is none."
+msgstr "Использует первый «Диспетчер задач» на панелях. Если его нет — свой список."
+
+#: package/contents/ui/configApps.qml:111
+msgid "Use my own list"
+msgstr "Свой список"
+
+#: package/contents/ui/configApps.qml:124
+#: package/contents/ui/configSetups.qml:146
+msgid "Desktop file name, e.g. firefox or org.kde.kate"
+msgstr "Имя .desktop-файла, например firefox или org.kde.kate"
+
+#: package/contents/ui/configApps.qml:125
+msgid "No pinned apps. Pin apps from the launcher or add one below."
+msgstr "Нет закреплённых приложений. Закрепите их в меню или добавьте ниже."
+
+#: package/contents/ui/configApps.qml:128
+msgid "Drop a .desktop file on the dock's apps to pin it."
+msgstr "Перетащите .desktop-файл на приложения дока, чтобы закрепить."
+
+#: package/contents/ui/configApps.qml:135
+msgid "Magnify icons under the pointer"
+msgstr "Увеличивать значки под указателем"
+
+#: package/contents/ui/configApps.qml:140
+msgid "Peek: hovering a window preview shows only that window"
+msgstr "Подсветка: наведение на эскиз окна показывает только его"
+
+#: package/contents/ui/configApps.qml:147
+msgid "Keyboard"
+msgstr "Клавиатура"
+
+#: package/contents/ui/configApps.qml:162
+msgid "Meta+1 to Meta+9 open or switch to the pinned apps, in dock order."
+msgstr "Meta+1…Meta+9 открывают или переключают закреплённые приложения в порядке дока."
+
+#: package/contents/ui/configApps.qml:167
+msgid "Provided by the Dockyard Shortcuts KWin script. Meta alone opens the launcher."
+msgstr "Работает через KWin-скрипт Dockyard Shortcuts. Одна клавиша Meta открывает меню."
+
+#: package/contents/ui/configApps.qml:176
+msgid "Shortcuts…"
+msgstr "Сочетания клавиш…"
+
+#: package/contents/ui/configClock.qml:22
+msgid "Digital"
+msgstr "Цифровые"
+
+#: package/contents/ui/configClock.qml:22
+msgid "Seconds and date"
+msgstr "Секунды и дата"
+
+#: package/contents/ui/configClock.qml:23
+msgid "Flip"
+msgstr "Флип"
+
+#: package/contents/ui/configClock.qml:23
+msgid "Split-flap digits"
+msgstr "Перекидные цифры"
+
+#: package/contents/ui/configClock.qml:24
+msgid "Segment"
+msgstr "Сегменты"
+
+#: package/contents/ui/configClock.qml:24
+msgid "Seven-segment display"
+msgstr "Семисегментный индикатор"
+
+#: package/contents/ui/configClock.qml:25
+msgid "Analog classic"
+msgstr "Аналоговые классические"
+
+#: package/contents/ui/configClock.qml:25
+msgid "Light face"
+msgstr "Светлый циферблат"
+
+#: package/contents/ui/configClock.qml:26
+msgid "Analog dark"
+msgstr "Аналоговые тёмные"
+
+#: package/contents/ui/configClock.qml:26
+msgid "Dark face"
+msgstr "Тёмный циферблат"
+
+#: package/contents/ui/configClock.qml:27
+msgid "Analog minimal"
+msgstr "Аналоговые минимальные"
+
+#: package/contents/ui/configClock.qml:27
+msgid "Hands only"
+msgstr "Только стрелки"
+
+#: package/contents/ui/configClock.qml:28
+msgid "World analog"
+msgstr "Мировые аналоговые"
+
+#: package/contents/ui/configClock.qml:28
+msgid "A face per time zone"
+msgstr "Свой циферблат для каждого часового пояса"
+
+#: package/contents/ui/configClock.qml:29
+msgid "World list"
+msgstr "Мировой список"
+
+#: package/contents/ui/configClock.qml:29
+msgid "Zones as rows"
+msgstr "Пояса строками"
+
+#: package/contents/ui/configClock.qml:30
+msgid "World time"
+msgstr "Мировое время"
+
+#: package/contents/ui/configClock.qml:30
+msgid "First zone only"
+msgstr "Только первый пояс"
+
+#: package/contents/ui/configClock.qml:31
+msgid "7 days"
+msgstr "7 дней"
+
+#: package/contents/ui/configClock.qml:31
+msgid "Forecast for the week"
+msgstr "Прогноз на неделю"
+
+#: package/contents/ui/configClock.qml:32
+#: package/contents/ui/launcher/DashboardPanel.qml:850
+#: package/contents/ui/launcher/DashboardPanel.qml:916
+#: package/contents/ui/modules/ClockStylesModule.qml:116
+#: package/contents/ui/modules/WeatherFaces.qml:115
+#: package/contents/ui/popups/CalendarPanel.qml:195
+#: package/contents/ui/popups/CalendarPanel.qml:370
+#: package/contents/ui/popups/WeatherPanel.qml:232
+msgid "Today"
+msgstr "Сегодня"
+
+#: package/contents/ui/configClock.qml:32
+msgid "Date and forecast"
+msgstr "Дата и прогноз"
+
+#: package/contents/ui/configClock.qml:43
+msgid "%1  (UTC%2%3)"
+msgstr "%1  (UTC%2%3)"
+
+#: package/contents/ui/configClock.qml:50
+msgid "Clock style"
+msgstr "Стиль часов"
+
+#: package/contents/ui/configClock.qml:51
+msgid "Look of the Clock styles tile. Turn the tile on in Widgets."
+msgstr "Вид плитки «Стили часов». Включите её в «Виджетах»."
+
+#: package/contents/ui/configClock.qml:101
+msgid "This style shows the forecast. Set your location on the Weather page."
+msgstr "Этот стиль показывает прогноз. Укажите местоположение на странице «Погода»."
+
+#: package/contents/ui/configClock.qml:110
+#: package/contents/ui/configWidgets.qml:229 package/contents/ui/main.qml:924
+#: package/contents/ui/main.qml:2199
+#: package/contents/ui/popups/GalleryPanel.qml:27
+msgid "World clocks"
+msgstr "Мировые часы"
+
+#: package/contents/ui/configClock.qml:111
+msgid "Used by the World clocks tile and the world clock styles. The tile shows the first three."
+msgstr "Используется плиткой «Мировые часы» и мировыми стилями часов. Плитка показывает первые три."
+
+#: package/contents/ui/configClock.qml:117
+msgid "%1 (not supported)"
+msgstr "%1 (не поддерживается)"
+
+#: package/contents/ui/configClock.qml:119
+msgid "No time zones yet."
+msgstr "Часовые пояса не добавлены."
+
+#: package/contents/ui/configClock.qml:124 package/contents/ui/main.qml:923
+#: package/contents/ui/main.qml:1710
+#: package/contents/ui/popups/GalleryPanel.qml:26
+msgid "Calendar"
+msgstr "Календарь"
+
+#: package/contents/ui/configClock.qml:125
+msgid "The Calendar tile shows your next event from either source, or both."
+msgstr "Плитка «Календарь» показывает ближайшее событие из любого источника или из обоих."
+
+#: package/contents/ui/configClock.qml:128
+msgid "Calendar feed:"
+msgstr "Лента календаря:"
+
+#: package/contents/ui/configClock.qml:129
+msgid "An iCal or webcal link (Google: Settings → Integrate calendar → Secret address), or a local .ics file."
+msgstr "Ссылка iCal или webcal (Google: «Настройки» → «Интеграция календаря» → «Секретный адрес») или локальный файл .ics."
+
+#: package/contents/ui/configClock.qml:137
+msgid "Browse…"
+msgstr "Обзор…"
+
+#: package/contents/ui/configClock.qml:147
+msgid "Plane issues assigned to you with a due date"
+msgstr "Задачи Plane, назначенные вам, со сроком"
+
+#: package/contents/ui/configClock.qml:151
+msgid "Server:"
+msgstr "Сервер:"
+
+#: package/contents/ui/configClock.qml:152
+msgid "Change only for a self-hosted Plane."
+msgstr "Меняйте только для собственного сервера Plane."
+
+#: package/contents/ui/configClock.qml:160
+msgid "Workspace slug:"
+msgstr "Идентификатор рабочей области:"
+
+#: package/contents/ui/configClock.qml:168
+msgid "API key:"
+msgstr "Ключ API:"
+
+#: package/contents/ui/configClock.qml:169
+msgid "Plane → Profile settings → Personal access tokens. Stored in the Plasma config file."
+msgstr "Plane → «Настройки профиля» → «Личные токены доступа». Хранится в файле настроек Plasma."
+
+#: package/contents/ui/configClock.qml:181
+msgid "Choose a calendar file"
+msgstr "Выберите файл календаря"
+
+#: package/contents/ui/configClock.qml:182
+msgid "iCalendar files (*.ics)"
+msgstr "Файлы iCalendar (*.ics)"
+
+#: package/contents/ui/configClock.qml:182
+msgid "All files (*)"
+msgstr "Все файлы (*)"
+
+#: package/contents/ui/configOptions.qml:34
+msgid "Temperature and high/low"
+msgstr "Температура и макс/мин"
+
+#: package/contents/ui/configOptions.qml:34
+msgid "Details (wind, rain, UV)"
+msgstr "Подробности (ветер, дождь, УФ)"
+
+#: package/contents/ui/configOptions.qml:35
+msgid "Today and next 3 days"
+msgstr "Сегодня и 3 дня"
+
+#: package/contents/ui/configOptions.qml:35
+msgid "Conditions in words"
+msgstr "Погода словами"
+
+#: package/contents/ui/configOptions.qml:36
+msgid "Next 6 hours"
+msgstr "Ближайшие 6 часов"
+
+#: package/contents/ui/configOptions.qml:36
+msgid "Sunrise and sunset"
+msgstr "Восход и закат"
+
+#: package/contents/ui/configOptions.qml:37
+msgid "Full (art, title, controls)"
+msgstr "Полный (обложка, название, управление)"
+
+#: package/contents/ui/configOptions.qml:37
+msgid "Compact"
+msgstr "Компактный"
+
+#: package/contents/ui/configOptions.qml:38
+msgid "Mini (art and play)"
+msgstr "Мини (обложка и воспроизведение)"
+
+#: package/contents/ui/configOptions.qml:38
+msgid "Bar (title and controls)"
+msgstr "Полоса (название и управление)"
+
+#: package/contents/ui/configOptions.qml:39
+msgid "Ring"
+msgstr "Кольцо"
+
+#: package/contents/ui/configOptions.qml:39
+msgid "Core (fill level)"
+msgstr "Ядро (уровень заряда)"
+
+#: package/contents/ui/configOptions.qml:40
+msgid "Dots"
+msgstr "Точки"
+
+#: package/contents/ui/configOptions.qml:40
+msgid "Gauge"
+msgstr "Индикатор"
+
+#: package/contents/ui/configOptions.qml:41
+msgid "By CPU"
+msgstr "По ЦП"
+
+#: package/contents/ui/configOptions.qml:41
+msgid "By memory"
+msgstr "По памяти"
+
+#: package/contents/ui/configOptions.qml:56
+msgid "Every second"
+msgstr "Каждую секунду"
+
+#: package/contents/ui/configOptions.qml:57
+msgid "Every 2 seconds (default)"
+msgstr "Каждые 2 секунды (по умолчанию)"
+
+#: package/contents/ui/configOptions.qml:58
+msgid "Every 5 seconds"
+msgstr "Каждые 5 секунд"
+
+#: package/contents/ui/configOptions.qml:59
+#: package/contents/ui/configOptions.qml:63
+msgid "Every 10 seconds"
+msgstr "Каждые 10 секунд"
+
+#: package/contents/ui/configOptions.qml:60
+#: package/contents/ui/configOptions.qml:64
+msgid "Every 30 seconds"
+msgstr "Каждые 30 секунд"
+
+#: package/contents/ui/configOptions.qml:65
+msgid "Every minute (default)"
+msgstr "Каждую минуту (по умолчанию)"
+
+#: package/contents/ui/configOptions.qml:66
+msgid "Every 5 minutes"
+msgstr "Каждые 5 минут"
+
+#: package/contents/ui/configOptions.qml:67
+msgid "Every 15 minutes"
+msgstr "Каждые 15 минут"
+
+#: package/contents/ui/configOptions.qml:68
+msgid "Every hour"
+msgstr "Каждый час"
+
+#: package/contents/ui/configOptions.qml:72
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: package/contents/ui/configOptions.qml:73
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+#: package/contents/ui/configOptions.qml:76
+#: package/contents/ui/popups/AudioPanel.qml:168
+msgid "Mute"
+msgstr "Без звука"
+
+#: package/contents/ui/configOptions.qml:77
+msgid "Quick Share"
+msgstr "Быстрый обмен"
+
+#: package/contents/ui/configOptions.qml:108
+msgid "Timed out after 30 seconds"
+msgstr "Превышено время ожидания (30 с)"
+
+#: package/contents/ui/configOptions.qml:109
+msgid "Exit code %1: %2"
+msgstr "Код выхода %1: %2"
+
+#: package/contents/ui/configOptions.qml:110
+#: package/contents/ui/modules/ScriptModule.qml:102
+msgid "No output"
+msgstr "Нет вывода"
+
+#: package/contents/ui/configOptions.qml:123
+msgid "Widget looks"
+msgstr "Виды виджетов"
+
+#: package/contents/ui/configOptions.qml:124
+msgid "Pick how a widget is drawn. Each one is still a single widget you turn on in Widgets."
+msgstr "Выберите, как рисуется виджет. Это всё тот же один виджет, включаемый в «Виджетах»."
+
+#: package/contents/ui/configOptions.qml:127
+msgid "Weather:"
+msgstr "Погода:"
+
+#: package/contents/ui/configOptions.qml:131
+msgid "Now playing:"
+msgstr "Сейчас играет:"
+
+#: package/contents/ui/configOptions.qml:138
+msgid "Show a progress line for the playing track"
+msgstr "Показывать полосу прогресса трека"
+
+#: package/contents/ui/configOptions.qml:142
+#: package/contents/ui/configOptions.qml:202
+msgid "Battery:"
+msgstr "Батарея:"
+
+#: package/contents/ui/configOptions.qml:146
+msgid "Top processes:"
+msgstr "Процессы:"
+
+#: package/contents/ui/configOptions.qml:152
+#: package/contents/ui/configWidgets.qml:261 package/contents/ui/main.qml:927
+#: package/contents/ui/main.qml:1591
+#: package/contents/ui/popups/GalleryPanel.qml:44
+#: package/contents/ui/popups/NotificationsPanel.qml:59
+msgid "Notifications"
+msgstr "Уведомления"
+
+#: package/contents/ui/configOptions.qml:153
+msgid "The dock runs Plasma's notification server, so apps can notify you without a Notifications widget in a panel."
+msgstr "Док запускает сервер уведомлений Plasma, поэтому приложения могут уведомлять вас без виджета «Уведомления» на панели."
+
+#: package/contents/ui/configOptions.qml:156
+msgid "Popups:"
+msgstr "Всплывающие уведомления:"
+
+#: package/contents/ui/configOptions.qml:159
+msgid "Show new notifications in the screen corner"
+msgstr "Показывать новые уведомления в углу экрана"
+
+#: package/contents/ui/configOptions.qml:165
+msgid "Sensors"
+msgstr "Датчики"
+
+#: package/contents/ui/configOptions.qml:166
+msgid "How often the CPU, temperature, network and battery tiles update. Slower uses less power."
+msgstr "Как часто обновляются плитки ЦП, температуры, сети и батареи. Реже — меньше энергопотребления."
+
+#: package/contents/ui/configOptions.qml:169
+#: package/contents/ui/configOptions.qml:300
+msgid "Refresh:"
+msgstr "Обновление:"
+
+#: package/contents/ui/configOptions.qml:175
+msgid "Every %1 ms"
+msgstr "Каждые %1 мс"
+
+#: package/contents/ui/configOptions.qml:183
+msgid "Stats tile:"
+msgstr "Плитка «Система»:"
+
+#: package/contents/ui/configOptions.qml:186
+msgid "Nested rings for CPU, RAM and disk"
+msgstr "Вложенные кольца для ЦП, ОЗУ и диска"
+
+#: package/contents/ui/configOptions.qml:195
+msgid "Devices:"
+msgstr "Устройства:"
+
+#: package/contents/ui/configOptions.qml:198
+msgid "List phones, mice and headsets in the battery popup"
+msgstr "Показывать телефоны, мыши и гарнитуры в окне батареи"
+
+#: package/contents/ui/configOptions.qml:204
+msgid "No battery found. Desktops without one can turn the Battery tile off."
+msgstr "Батарея не найдена. На компьютерах без неё плитку «Батарея» можно отключить."
+
+#: package/contents/ui/configOptions.qml:210
+msgid "Custom"
+msgstr "Другой"
+
+#: package/contents/ui/configOptions.qml:223
+msgid "Scan again"
+msgstr "Сканировать снова"
+
+#: package/contents/ui/configOptions.qml:229
+msgid "Reading:"
+msgstr "Показание:"
+
+#: package/contents/ui/configOptions.qml:239
+#, javascript-format
+msgid "%1% charged"
+msgstr "%1% заряда"
+
+#: package/contents/ui/configOptions.qml:240
+msgid "No reading from this device"
+msgstr "Нет данных от этого устройства"
+
+#: package/contents/ui/configOptions.qml:248
+#: package/contents/ui/configWidgets.qml:257
+#: package/contents/ui/popups/GalleryPanel.qml:48
+msgid "Script output"
+msgstr "Вывод команды"
+
+#: package/contents/ui/configOptions.qml:249
+msgid "The tile runs a shell command as your user. It shows the first line of the output big and the second line small. Commands stop after 30 seconds."
+msgstr "Плитка выполняет команду оболочки от вашего имени. Первая строка вывода показывается крупно, вторая — мелко. Команды прерываются через 30 секунд."
+
+#: package/contents/ui/configOptions.qml:252
+msgid "Command:"
+msgstr "Команда:"
+
+#: package/contents/ui/configOptions.qml:253
+msgid "Example: checkupdates | wc -l"
+msgstr "Пример: checkupdates | wc -l"
+
+#: package/contents/ui/configOptions.qml:260
+msgid "Test"
+msgstr "Проверить"
+
+#: package/contents/ui/configOptions.qml:271
+msgid "Result:"
+msgstr "Результат:"
+
+#: package/contents/ui/configOptions.qml:280
+msgid "Label:"
+msgstr "Подпись:"
+
+#: package/contents/ui/configOptions.qml:283
+#: package/contents/ui/modules/ScriptModule.qml:90
+msgid "Script"
+msgstr "Скрипт"
+
+#: package/contents/ui/configOptions.qml:288
+msgid "Icon name:"
+msgstr "Имя значка:"
+
+#: package/contents/ui/configOptions.qml:305
+msgid "Every %1 seconds"
+msgstr "Каждые %1 с"
+
+#: package/contents/ui/configOptions.qml:313
+msgid "On click:"
+msgstr "По нажатию:"
+
+#: package/contents/ui/configOptions.qml:314
+msgid "Leave empty to run the command again on click."
+msgstr "Оставьте пустым, чтобы по нажатию выполнять команду снова."
+
+#: package/contents/ui/configOptions.qml:324
+#: package/contents/ui/configWidgets.qml:260
+#: package/contents/ui/popups/GalleryPanel.qml:43
+msgid "Quick toggles"
+msgstr "Быстрые переключатели"
+
+#: package/contents/ui/configOptions.qml:325
+msgid "The Quick toggles tile."
+msgstr "Плитка быстрых переключателей."
+
+#: package/contents/ui/configOptions.qml:328
+msgid "Style:"
+msgstr "Стиль:"
+
+#: package/contents/ui/configOptions.qml:332
+msgid "Status strip: icons only, click opens Quick Settings"
+msgstr "Полоса состояния: только значки, нажатие открывает быстрые настройки"
+
+#: package/contents/ui/configOptions.qml:337
+msgid "Toggle row: each icon switches its setting"
+msgstr "Ряд переключателей: каждый значок меняет свою настройку"
+
+#: package/contents/ui/configOptions.qml:344
+msgid "Show:"
+msgstr "Показывать:"
+
+#: package/contents/ui/configSetups.qml:16
+msgid "Side by side"
+msgstr "Рядом"
+
+#: package/contents/ui/configSetups.qml:18
+msgid "One large, others stacked"
+msgstr "Одно большое, остальные стопкой"
+
+#: package/contents/ui/configSetups.qml:48
+#: package/contents/ui/configSetups.qml:98 package/contents/ui/main.qml:651
+msgid "Setup %1"
+msgstr "Набор %1"
+
+#: package/contents/ui/configSetups.qml:88
+msgid "A setup opens its apps (or brings up the ones already running) and tiles them across the screen. Run one from the App Setups row of the Dashboard Start style. There, Save current turns the windows you have open into a setup."
+msgstr "Набор открывает приложения (или поднимает уже запущенные) и раскладывает их по экрану. Запускайте наборы из ряда «Наборы приложений» на дашборде. Там «Сохранить текущие» превращает открытые окна в набор."
+
+#: package/contents/ui/configSetups.qml:101
+msgid "Name:"
+msgstr "Название:"
+
+#: package/contents/ui/configSetups.qml:110
+#: package/contents/ui/configSetups.qml:130
+msgid "Layout:"
+msgstr "Раскладка:"
+
+#: package/contents/ui/configSetups.qml:117
+msgid "Saved window positions (%1 windows). Each one goes back to its own monitor."
+msgstr "Сохранённые позиции окон (%1 окон). Каждое возвращается на свой монитор."
+
+#: package/contents/ui/configSetups.qml:120
+msgid "Use a tiled layout"
+msgstr "Использовать мозаичную раскладку"
+
+#: package/contents/ui/configSetups.qml:147
+msgid "No apps yet. Add one below."
+msgstr "Приложений пока нет. Добавьте ниже."
+
+#: package/contents/ui/configSetups.qml:152
+msgid "Delete setup"
+msgstr "Удалить набор"
+
+#: package/contents/ui/configSetups.qml:160
+msgid "Add a setup"
+msgstr "Добавить набор"
+
+#: package/contents/ui/configWeather.qml:39
+msgid "Lookup failed. Check your connection."
+msgstr "Не удалось найти. Проверьте подключение."
+
+#: package/contents/ui/configWeather.qml:42
+msgid "Looking up…"
+msgstr "Поиск…"
+
+#: package/contents/ui/configWeather.qml:51
+msgid "No city called “%1”"
+msgstr "Город «%1» не найден"
+
+#: package/contents/ui/configWeather.qml:68
+msgid "Location"
+msgstr "Местоположение"
+
+#: package/contents/ui/configWeather.qml:69
+msgid "Used by the Weather tile, the Clock tile and the 7 days and Today clock styles."
+msgstr "Используется плитками «Погода» и «Часы», а также стилями «7 дней» и «Сегодня»."
+
+#: package/contents/ui/configWeather.qml:85
+msgid "No location set"
+msgstr "Местоположение не указано"
+
+#: package/contents/ui/configWeather.qml:86
+msgid "Custom coordinates"
+msgstr "Свои координаты"
+
+#: package/contents/ui/configWeather.qml:92
+msgid "%1, %2"
+msgstr "%1, %2"
+
+#: package/contents/ui/configWeather.qml:93
+msgid "Weather stays empty until you pick a city."
+msgstr "Погода не появится, пока вы не выберете город."
+
+#: package/contents/ui/configWeather.qml:100
+msgid "Detect"
+msgstr "Определить"
+
+#: package/contents/ui/configWeather.qml:102
+msgid "Guess from your IP address (ipapi.co)"
+msgstr "Определить по IP-адресу (ipapi.co)"
+
+#: package/contents/ui/configWeather.qml:112
+msgid "Search for a city, then press Enter"
+msgstr "Найдите город и нажмите Enter"
+
+#: package/contents/ui/configWeather.qml:157
+msgid "Enter coordinates by hand"
+msgstr "Ввести координаты вручную"
+
+#: package/contents/ui/configWeather.qml:161
+msgid "Latitude, longitude:"
+msgstr "Широта, долгота:"
+
+#: package/contents/ui/configWeather.qml:165
+msgid "Latitude"
+msgstr "Широта"
+
+#: package/contents/ui/configWeather.qml:172
+msgid "Longitude"
+msgstr "Долгота"
+
+#: package/contents/ui/configWeather.qml:180
+msgid "Units"
+msgstr "Единицы"
+
+#: package/contents/ui/configWeather.qml:185
+msgid "Celsius (°C)"
+msgstr "Цельсий (°C)"
+
+#: package/contents/ui/configWeather.qml:190
+msgid "Fahrenheit (°F)"
+msgstr "Фаренгейт (°F)"
+
+#: package/contents/ui/configWeather.qml:198
+msgid "Forecast data from Open-Meteo."
+msgstr "Данные прогноза — Open-Meteo."
+
+#: package/contents/ui/configWidgets.qml:94
+msgid "Options on the %1 page"
+msgstr "Параметры на странице «%1»"
+
+#: package/contents/ui/configWidgets.qml:141
+msgid "Widgets in the dock"
+msgstr "Виджеты в доке"
+
+#: package/contents/ui/configWidgets.qml:155
+msgid "%1 of %2 on"
+msgstr "%1 из %2 включено"
+
+#: package/contents/ui/configWidgets.qml:163
+msgid "Turn widgets on to add them to the dock. Drag tiles on the dock to reorder them."
+msgstr "Включайте виджеты, чтобы добавить их в док. Перетаскивайте плитки в доке, чтобы менять порядок."
+
+#: package/contents/ui/configWidgets.qml:171
+#: package/contents/ui/popups/GalleryPanel.qml:135
+msgid "Search widgets"
+msgstr "Поиск виджетов"
+
+#: package/contents/ui/configWidgets.qml:178
+msgid "Presets"
+msgstr "Наборы"
+
+#: package/contents/ui/configWidgets.qml:186
+msgid "Minimal"
+msgstr "Минимум"
+
+#: package/contents/ui/configWidgets.qml:190
+msgid "Everyday"
+msgstr "Повседневный"
+
+#: package/contents/ui/configWidgets.qml:195
+msgid "Monitor"
+msgstr "Мониторинг"
+
+#: package/contents/ui/configWidgets.qml:200
+msgid "All off"
+msgstr "Всё выключено"
+
+#: package/contents/ui/configWidgets.qml:206
+msgid "Undo preset"
+msgstr "Отменить набор"
+
+#: package/contents/ui/configWidgets.qml:216
+#: package/contents/ui/popups/GalleryPanel.qml:218
+msgid "No widget matches “%1”"
+msgstr "Нет виджетов по запросу «%1»"
+
+#: package/contents/ui/configWidgets.qml:220
+msgid "Time and date"
+msgstr "Время и дата"
+
+#: package/contents/ui/configWidgets.qml:224
+#: package/contents/ui/popups/GalleryPanel.qml:22
+msgid "Time with today’s weather"
+msgstr "Время с погодой на сегодня"
+
+#: package/contents/ui/configWidgets.qml:224 package/contents/ui/main.qml:922
+#: package/contents/ui/main.qml:1753 package/contents/ui/main.qml:1765
+#: package/contents/ui/popups/GalleryPanel.qml:22
+msgid "Clock"
+msgstr "Часы"
+
+#: package/contents/ui/configWidgets.qml:224
+#: package/contents/ui/configWidgets.qml:275
+#: package/contents/ui/launcher/DashboardPanel.qml:700
+#: package/contents/ui/main.qml:929 package/contents/ui/main.qml:1397
+#: package/contents/ui/popups/GalleryPanel.qml:52
+msgid "Weather"
+msgstr "Погода"
+
+#: package/contents/ui/configWidgets.qml:225
+#: package/contents/ui/popups/GalleryPanel.qml:23
+msgid "Weekday and date"
+msgstr "День недели и дата"
+
+#: package/contents/ui/configWidgets.qml:225 package/contents/ui/main.qml:1700
+#: package/contents/ui/main.qml:2164
+#: package/contents/ui/popups/GalleryPanel.qml:23
+msgid "Date"
+msgstr "Дата"
+
+#: package/contents/ui/configWidgets.qml:226
+#: package/contents/ui/popups/GalleryPanel.qml:24
+msgid "Today as one big number"
+msgstr "Сегодня одним крупным числом"
+
+#: package/contents/ui/configWidgets.qml:226
+#: package/contents/ui/popups/GalleryPanel.qml:24
+msgid "Day number"
+msgstr "Номер дня"
+
+#: package/contents/ui/configWidgets.qml:227
+#: package/contents/ui/popups/GalleryPanel.qml:25
+msgid "Flip, analog or segment face"
+msgstr "Перекидной, аналоговый или сегментный циферблат"
+
+#: package/contents/ui/configWidgets.qml:227
+#: package/contents/ui/popups/GalleryPanel.qml:25
+msgid "Clock styles"
+msgstr "Стили часов"
+
+#: package/contents/ui/configWidgets.qml:227
+#: package/contents/ui/configWidgets.qml:228
+#: package/contents/ui/configWidgets.qml:229
+msgid "Clock & Calendar"
+msgstr "Часы и календарь"
+
+#: package/contents/ui/configWidgets.qml:228
+#: package/contents/ui/popups/GalleryPanel.qml:26
+msgid "Your next event"
+msgstr "Ближайшее событие"
+
+#: package/contents/ui/configWidgets.qml:228
+msgid "Calendar (next event)"
+msgstr "Календарь (ближайшее событие)"
+
+#: package/contents/ui/configWidgets.qml:229
+#: package/contents/ui/popups/GalleryPanel.qml:27
+msgid "Up to three time zones"
+msgstr "До трёх часовых поясов"
+
+#: package/contents/ui/configWidgets.qml:230
+#: package/contents/ui/popups/GalleryPanel.qml:28
+msgid "How much of today is gone"
+msgstr "Сколько прошло от сегодняшнего дня"
+
+#: package/contents/ui/configWidgets.qml:230
+#: package/contents/ui/popups/GalleryPanel.qml:28
+msgid "Day progress"
+msgstr "Прогресс дня"
+
+#: package/contents/ui/configWidgets.qml:231
+#: package/contents/ui/popups/GalleryPanel.qml:29
+msgid "How much of the month is gone"
+msgstr "Сколько прошло от месяца"
+
+#: package/contents/ui/configWidgets.qml:231
+#: package/contents/ui/popups/GalleryPanel.qml:29
+msgid "Month progress"
+msgstr "Прогресс месяца"
+
+#: package/contents/ui/configWidgets.qml:232
+#: package/contents/ui/popups/GalleryPanel.qml:30
+msgid "How much of the year is gone"
+msgstr "Сколько прошло от года"
+
+#: package/contents/ui/configWidgets.qml:232
+#: package/contents/ui/popups/GalleryPanel.qml:30
+msgid "Year progress"
+msgstr "Прогресс года"
+
+#: package/contents/ui/configWidgets.qml:236
+#: package/contents/ui/popups/GalleryPanel.qml:67
+msgid "Productivity"
+msgstr "Продуктивность"
+
+#: package/contents/ui/configWidgets.qml:240
+#: package/contents/ui/popups/GalleryPanel.qml:31
+msgid "25 / 5 minute focus cycles"
+msgstr "Циклы фокуса 25/5 минут"
+
+#: package/contents/ui/configWidgets.qml:240 package/contents/ui/main.qml:1429
+#: package/contents/ui/popups/GalleryPanel.qml:31
+msgid "Pomodoro"
+msgstr "Помодоро"
+
+#: package/contents/ui/configWidgets.qml:241
+#: package/contents/ui/popups/GalleryPanel.qml:32
+msgid "Countdown with presets"
+msgstr "Обратный отсчёт с пресетами"
+
+#: package/contents/ui/configWidgets.qml:241 package/contents/ui/main.qml:1436
+#: package/contents/ui/popups/GalleryPanel.qml:32
+msgid "Timer"
+msgstr "Таймер"
+
+#: package/contents/ui/configWidgets.qml:242
+#: package/contents/ui/popups/GalleryPanel.qml:33
+msgid "Start, pause and reset"
+msgstr "Запуск, пауза и сброс"
+
+#: package/contents/ui/configWidgets.qml:242 package/contents/ui/main.qml:1443
+#: package/contents/ui/modules/StopwatchModule.qml:84
+#: package/contents/ui/popups/GalleryPanel.qml:33
+msgid "Stopwatch"
+msgstr "Секундомер"
+
+#: package/contents/ui/configWidgets.qml:243
+#: package/contents/ui/popups/GalleryPanel.qml:34
+msgid "A quick task list"
+msgstr "Быстрый список задач"
+
+#: package/contents/ui/configWidgets.qml:243 package/contents/ui/main.qml:1460
+#: package/contents/ui/popups/GalleryPanel.qml:34
+#: package/contents/ui/popups/TodosPanel.qml:165
+msgid "Todos"
+msgstr "Задачи"
+
+#: package/contents/ui/configWidgets.qml:244
+#: package/contents/ui/popups/GalleryPanel.qml:35
+msgid "Several quick notes"
+msgstr "Несколько быстрых заметок"
+
+#: package/contents/ui/configWidgets.qml:244 package/contents/ui/main.qml:1660
+#: package/contents/ui/modules/NotesModule.qml:20
+#: package/contents/ui/popups/GalleryPanel.qml:35
+#: package/contents/ui/popups/NotesPanel.qml:71
+msgid "Notes"
+msgstr "Заметки"
+
+#: package/contents/ui/configWidgets.qml:248
+#: package/contents/ui/popups/GalleryPanel.qml:68
+#: package/contents/ui/popups/StatsPanel.qml:145
+msgid "System"
+msgstr "Система"
+
+#: package/contents/ui/configWidgets.qml:252
+#: package/contents/ui/popups/GalleryPanel.qml:36
+msgid "CPU, RAM and disk rings"
+msgstr "Кольца ЦП, ОЗУ и диска"
+
+#: package/contents/ui/configWidgets.qml:252
+#: package/contents/ui/popups/GalleryPanel.qml:36
+msgid "System stats"
+msgstr "Система"
+
+#: package/contents/ui/configWidgets.qml:252
+#: package/contents/ui/configWidgets.qml:253
+#: package/contents/ui/configWidgets.qml:254
+#: package/contents/ui/configWidgets.qml:257
+#: package/contents/ui/configWidgets.qml:258
+#: package/contents/ui/configWidgets.qml:260
+#: package/contents/ui/configWidgets.qml:274
+#: package/contents/ui/configWidgets.qml:277
+#: package/contents/ui/popups/GalleryPanel.qml:124
+msgid "Widget options"
+msgstr "Параметры виджетов"
+
+#: package/contents/ui/configWidgets.qml:253
+#: package/contents/ui/popups/GalleryPanel.qml:37
+msgid "CPU heat and load"
+msgstr "Температура и нагрузка ЦП"
+
+#: package/contents/ui/configWidgets.qml:253
+msgid "CPU temperature"
+msgstr "Температура ЦП"
+
+#: package/contents/ui/configWidgets.qml:254
+#: package/contents/ui/popups/GalleryPanel.qml:38
+msgid "Download and upload speed"
+msgstr "Скорость загрузки и отдачи"
+
+#: package/contents/ui/configWidgets.qml:254
+#: package/contents/ui/popups/GalleryPanel.qml:38
+msgid "Network speed"
+msgstr "Скорость сети"
+
+#: package/contents/ui/configWidgets.qml:255
+#: package/contents/ui/popups/GalleryPanel.qml:39
+msgid "Used space on your disk"
+msgstr "Занятое место на диске"
+
+#: package/contents/ui/configWidgets.qml:255
+#: package/contents/ui/popups/GalleryPanel.qml:39
+msgid "Disk usage"
+msgstr "Занятое место"
+
+#: package/contents/ui/configWidgets.qml:256
+#: package/contents/ui/popups/GalleryPanel.qml:40
+msgid "5-hour and weekly plan limits"
+msgstr "Лимиты 5-часового и недельного плана"
+
+#: package/contents/ui/configWidgets.qml:256
+#: package/contents/ui/modules/ClaudeUsageModule.qml:61
+#: package/contents/ui/modules/ClaudeUsageModule.qml:62
+#: package/contents/ui/popups/GalleryPanel.qml:40
+msgid "Claude usage"
+msgstr "Расход Claude"
+
+#: package/contents/ui/configWidgets.qml:257
+#: package/contents/ui/popups/GalleryPanel.qml:48
+msgid "Your own command, on a timer"
+msgstr "Своя команда по таймеру"
+
+#: package/contents/ui/configWidgets.qml:258
+#: package/contents/ui/popups/GalleryPanel.qml:41
+msgid "Charge level and charging"
+msgstr "Уровень и состояние заряда"
+
+#: package/contents/ui/configWidgets.qml:259
+#: package/contents/ui/popups/GalleryPanel.qml:42
+msgid "Output level slider"
+msgstr "Ползунок уровня звука"
+
+#: package/contents/ui/configWidgets.qml:259
+msgid "Volume slider"
+msgstr "Ползунок громкости"
+
+#: package/contents/ui/configWidgets.qml:260
+#: package/contents/ui/popups/GalleryPanel.qml:43
+msgid "Wi-Fi, Bluetooth, Do Not Disturb"
+msgstr "Wi-Fi, Bluetooth, «Не беспокоить»"
+
+#: package/contents/ui/configWidgets.qml:261
+#: package/contents/ui/popups/GalleryPanel.qml:44
+msgid "Unread count and history"
+msgstr "Счётчик непрочитанных и история"
+
+#: package/contents/ui/configWidgets.qml:262
+#: package/contents/ui/popups/GalleryPanel.qml:45
+msgid "Search and reuse what you copied"
+msgstr "Поиск и повторное использование скопированного"
+
+#: package/contents/ui/configWidgets.qml:262
+#: package/contents/ui/popups/GalleryPanel.qml:45
+msgid "Clipboard history"
+msgstr "История буфера обмена"
+
+#: package/contents/ui/configWidgets.qml:263
+#: package/contents/ui/popups/GalleryPanel.qml:46
+msgid "Progress of file copies, while they run"
+msgstr "Прогресс копирования файлов"
+
+#: package/contents/ui/configWidgets.qml:263
+#: package/contents/ui/popups/GalleryPanel.qml:46
+msgid "Job progress"
+msgstr "Прогресс заданий"
+
+#: package/contents/ui/configWidgets.qml:264
+#: package/contents/ui/popups/GalleryPanel.qml:47
+msgid "Status icons from apps"
+msgstr "Значки состояния приложений"
+
+#: package/contents/ui/configWidgets.qml:264
+#: package/contents/ui/popups/GalleryPanel.qml:47
+msgid "System tray"
+msgstr "Системный лоток"
+
+#: package/contents/ui/configWidgets.qml:268
+msgid "Apps, media and weather"
+msgstr "Приложения, медиа и погода"
+
+#: package/contents/ui/configWidgets.qml:272
+#: package/contents/ui/popups/GalleryPanel.qml:49
+msgid "Start menu with search"
+msgstr "Меню «Пуск» с поиском"
+
+#: package/contents/ui/configWidgets.qml:272
+#: package/contents/ui/configWidgets.qml:273
+msgid "Apps"
+msgstr "Приложения"
+
+#: package/contents/ui/configWidgets.qml:273
+#: package/contents/ui/popups/GalleryPanel.qml:50
+msgid "Your apps, with running dots"
+msgstr "Ваши приложения с точками запуска"
+
+#: package/contents/ui/configWidgets.qml:274
+#: package/contents/ui/popups/GalleryPanel.qml:51
+msgid "Player controls, or a Spotify launcher"
+msgstr "Управление плеером или запуск Spotify"
+
+#: package/contents/ui/configWidgets.qml:274
+#: package/contents/ui/launcher/DashboardPanel.qml:1389
+#: package/contents/ui/main.qml:926 package/contents/ui/main.qml:2219
+#: package/contents/ui/popups/GalleryPanel.qml:51
+msgid "Now playing"
+msgstr "Сейчас играет"
+
+#: package/contents/ui/configWidgets.qml:275
+#: package/contents/ui/popups/GalleryPanel.qml:52
+msgid "Current conditions"
+msgstr "Текущие условия"
+
+#: package/contents/ui/configWidgets.qml:276
+#: package/contents/ui/popups/GalleryPanel.qml:53
+msgid "Trash at a glance"
+msgstr "Корзина"
+
+#: package/contents/ui/configWidgets.qml:276
+#: package/contents/ui/popups/GalleryPanel.qml:53
+msgid "Recycle bin"
+msgstr "Корзина"
+
+#: package/contents/ui/configWidgets.qml:277
+#: package/contents/ui/popups/GalleryPanel.qml:54
+msgid "Hungriest processes, by CPU or memory"
+msgstr "Самые нагружающие процессы, по ЦП или памяти"
+
+#: package/contents/ui/configWidgets.qml:277 package/contents/ui/main.qml:1611
+#: package/contents/ui/popups/GalleryPanel.qml:54
+msgid "Top processes"
+msgstr "Процессы"
+
+#: package/contents/ui/configWidgets.qml:278
+#: package/contents/ui/popups/GalleryPanel.qml:55
+msgid "Screen brightness slider"
+msgstr "Ползунок яркости"
+
+#: package/contents/ui/configWidgets.qml:278 package/contents/ui/main.qml:1413
+#: package/contents/ui/modules/BrightnessModule.qml:71
+#: package/contents/ui/popups/GalleryPanel.qml:55
+msgid "Brightness"
+msgstr "Яркость"
+
+#: package/contents/ui/configWidgets.qml:279
+#: package/contents/ui/popups/GalleryPanel.qml:56
+msgid "Last files and folders you opened"
+msgstr "Последние открытые файлы и папки"
+
+#: package/contents/ui/configWidgets.qml:279 package/contents/ui/main.qml:1421
+#: package/contents/ui/modules/RecentOpenedModule.qml:54
+#: package/contents/ui/popups/GalleryPanel.qml:56
+msgid "Recently opened"
+msgstr "Недавние"
+
+#: package/contents/ui/configWidgets.qml:280
+#: package/contents/ui/popups/GalleryPanel.qml:57
+msgid "Mute mic and speakers"
+msgstr "Отключить микрофон и динамики"
+
+#: package/contents/ui/configWidgets.qml:280 package/contents/ui/main.qml:1621
+#: package/contents/ui/modules/MicrophoneModule.qml:55
+#: package/contents/ui/popups/GalleryPanel.qml:57
+msgid "Microphone"
+msgstr "Микрофон"
+
+#: package/contents/ui/configWidgets.qml:281
+#: package/contents/ui/popups/GalleryPanel.qml:58
+msgid "Keyboard layout, click to switch"
+msgstr "Раскладка клавиатуры, нажмите для смены"
+
+#: package/contents/ui/configWidgets.qml:281
+#: package/contents/ui/popups/GalleryPanel.qml:58
+msgid "Language"
+msgstr "Язык"
+
+#: package/contents/ui/configWidgets.qml:282
+#: package/contents/ui/popups/GalleryPanel.qml:59
+msgid "Hide and restore all windows"
+msgstr "Скрыть и восстановить все окна"
+
+#: package/contents/ui/configWidgets.qml:282
+#: package/contents/ui/popups/GalleryPanel.qml:59
+msgid "Show desktop"
+msgstr "Показать рабочий стол"
+
+#: package/contents/ui/configWidgets.qml:283
+#: package/contents/ui/popups/GalleryPanel.qml:60
+msgid "One-click silence"
+msgstr "Тишина одним нажатием"
+
+#: package/contents/ui/configWidgets.qml:284
+#: package/contents/ui/popups/GalleryPanel.qml:61
+msgid "Capture the screen or a region"
+msgstr "Снимок экрана или области"
+
+#: package/contents/ui/configWidgets.qml:284
+msgid "Screenshot capture"
+msgstr "Снимок экрана"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:95
+msgid "This computer"
+msgstr "Этот компьютер"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:158
+#: package/contents/ui/launcher/LauncherPanel.qml:242
+msgid "just now"
+msgstr "только что"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:160
+#: package/contents/ui/launcher/LauncherPanel.qml:244
+msgid "%1 min ago"
+msgstr "%1 мин назад"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:162
+#: package/contents/ui/launcher/LauncherPanel.qml:246
+msgid "%1h ago"
+msgstr "%1 ч назад"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:164
+#: package/contents/ui/launcher/LauncherPanel.qml:248
+#, javascript-format
+msgid "%1d ago"
+msgstr "%1 дн. назад"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:207
+msgid "Unpin"
+msgstr "Открепить"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:217
+msgid "Run"
+msgstr "Запустить"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:225
+msgid "Rename…"
+msgstr "Переименовать…"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:237
+#: package/contents/ui/popups/TodosPanel.qml:142
+#: package/contents/ui/popups/TodosPanel.qml:147
+msgid "Delete"
+msgstr "Удалить"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:250
+msgid "Rename setup"
+msgstr "Переименовать набор"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:280
+#: package/contents/ui/modules/JobsModule.qml:108
+msgid "Open containing folder"
+msgstr "Открыть папку"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:288
+#: package/contents/ui/modules/JobsModule.qml:131
+msgid "Copy path"
+msgstr "Копировать путь"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:294
+msgid "Remove from recent"
+msgstr "Убрать из недавних"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:313
+#: package/contents/ui/launcher/DashboardPanel.qml:1443
+#: package/contents/ui/modules/JobsModule.qml:139
+#: package/contents/ui/popups/JobsPanel.qml:123
+msgid "Pause"
+msgstr "Пауза"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:313
+#: package/contents/ui/launcher/DashboardPanel.qml:1443
+msgid "Play"
+msgstr "Воспроизвести"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:318
+#: package/contents/ui/launcher/DashboardPanel.qml:1468
+msgid "Next track"
+msgstr "Следующий трек"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:324
+msgid "Previous track"
+msgstr "Предыдущий трек"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:331
+msgid "Open player"
+msgstr "Открыть плеер"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:382
+#: package/contents/ui/launcher/DashboardPanel.qml:824
+#: package/contents/ui/popups/CalendarPanel.qml:461
+msgid "New event"
+msgstr "Новое событие"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:386
+msgid "Title"
+msgstr "Название"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:412
+msgid "Opens Google Calendar with these filled in. Press Save there."
+msgstr "Откроет Google Календарь с заполненными полями. Нажмите там «Сохранить»."
+
+#: package/contents/ui/launcher/DashboardPanel.qml:417
+#: package/contents/ui/modules/JobsModule.qml:146
+msgid "Cancel"
+msgstr "Отмена"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:419
+msgid "Open in Google Calendar"
+msgstr "Открыть в Google Календаре"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:724
+msgid "H %1° · L %2°"
+msgstr "Д %1° · Н %2°"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:772
+#: package/contents/ui/launcher/DashboardPanel.qml:900
+#: package/contents/ui/main.qml:2158
+#: package/contents/ui/popups/WeatherPanel.qml:154
+msgid "Now"
+msgstr "Сейчас"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:798
+msgid "No weather yet"
+msgstr "Погода ещё не загружена"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:799
+msgid "Weather could not be loaded."
+msgstr "Не удалось загрузить погоду."
+
+#: package/contents/ui/launcher/DashboardPanel.qml:799
+msgid "Set a location in the widget settings."
+msgstr "Укажите местоположение в настройках виджета."
+
+#: package/contents/ui/launcher/DashboardPanel.qml:800
+#: package/contents/ui/modules/WeatherFaces.qml:47
+msgid "Set location"
+msgstr "Указать местоположение"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:878
+#: package/contents/ui/modules/CalendarModule.qml:57
+#: package/contents/ui/popups/CalendarPanel.qml:33
+#: package/contents/ui/popups/CalendarPanel.qml:413
+msgid "All day"
+msgstr "Весь день"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:914
+msgid "No calendar"
+msgstr "Нет календаря"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:915
+#: package/contents/ui/modules/CalendarModule.qml:35
+msgid "Calendar unavailable"
+msgstr "Календарь недоступен"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:916
+msgid "Nothing planned today"
+msgstr "На сегодня ничего не запланировано"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:917
+msgid "Add a calendar in the widget settings."
+msgstr "Добавьте календарь в настройках виджета."
+
+#: package/contents/ui/launcher/DashboardPanel.qml:918
+msgid "Check the calendar address."
+msgstr "Проверьте адрес календаря."
+
+#: package/contents/ui/launcher/DashboardPanel.qml:919
+msgid "Add calendar"
+msgstr "Добавить календарь"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:1022
+msgid "No devices"
+msgstr "Нет устройств"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:1023
+msgid "Paired Bluetooth and KDE Connect devices show their battery here."
+msgstr "Здесь показан заряд сопряжённых устройств Bluetooth и KDE Connect."
+
+#: package/contents/ui/launcher/DashboardPanel.qml:1040
+msgid "Pinned Apps"
+msgstr "Закреплённые приложения"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:1090
+msgid "App Setups"
+msgstr "Наборы приложений"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:1117
+msgid "Save current"
+msgstr "Сохранить текущие"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:1295
+msgid "%1 apps"
+msgstr "%1 прил."
+
+#: package/contents/ui/launcher/DashboardPanel.qml:1305
+msgid "Open the apps you want together, then Save current. Click a setup later to start and tile them."
+msgstr "Откройте нужные приложения и нажмите «Сохранить текущие». Позже щёлкните набор, чтобы запустить и разложить их."
+
+#: package/contents/ui/launcher/DashboardPanel.qml:1356
+msgid "Pick up where you left off"
+msgstr "Продолжить с того же места"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:1389
+msgid "Continue listening"
+msgstr "Продолжить прослушивание"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:1554
+msgid "Continue editing"
+msgstr "Продолжить работу"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:1554
+msgid "Recent file"
+msgstr "Недавний файл"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:1635
+msgid "Nothing to pick up yet"
+msgstr "Пока нечего продолжить"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:1636
+msgid "Music you play and files you open show up here."
+msgstr "Здесь появятся воспроизводимая музыка и открытые файлы."
+
+#: package/contents/ui/launcher/DashboardPanel.qml:1705
+msgid "Settings"
+msgstr "Настройки"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:1713
+#: package/contents/ui/launcher/LauncherPanel.qml:511
+#: package/contents/ui/launcher/LauncherPanel.qml:771
+msgid "All apps"
+msgstr "Все приложения"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:1751
+#: package/contents/ui/main.qml:1491
+#: package/contents/ui/modules/StorageModule.qml:46
+msgid "Storage"
+msgstr "Хранилище"
+
+#: package/contents/ui/launcher/DashboardPanel.qml:1757
+msgid "%1 used of %2"
+msgstr "%1 из %2"
+
+#: package/contents/ui/launcher/LauncherPanel.qml:266
+msgid "Unpin from launcher"
+msgstr "Открепить от меню"
+
+#: package/contents/ui/launcher/LauncherPanel.qml:266
+msgid "Pin to launcher"
+msgstr "Закрепить в меню"
+
+#: package/contents/ui/launcher/LauncherPanel.qml:275
+msgid "Remove from Menu…"
+msgstr "Удалить из меню…"
+
+#: package/contents/ui/launcher/LauncherPanel.qml:275
+msgid "Uninstall…"
+msgstr "Удалить приложение…"
+
+#: package/contents/ui/launcher/LauncherPanel.qml:519
+#: package/contents/ui/launcher/LauncherPanel.qml:765
+msgid "Pinned"
+msgstr "Закреплённые"
+
+#: package/contents/ui/launcher/LauncherPanel.qml:558
+msgid "Lock screen"
+msgstr "Заблокировать"
+
+#: package/contents/ui/launcher/LauncherPanel.qml:559
+#: package/contents/ui/launcher/PowerPill.qml:43
+msgid "Sleep"
+msgstr "Спящий режим"
+
+#: package/contents/ui/launcher/LauncherPanel.qml:560
+msgid "Restart…"
+msgstr "Перезагрузить…"
+
+#: package/contents/ui/launcher/LauncherPanel.qml:561
+msgid "Shut down…"
+msgstr "Выключить…"
+
+#: package/contents/ui/launcher/LauncherPanel.qml:635
+msgid "Search apps or type a sum"
+msgstr "Поиск приложений или сумма"
+
+#: package/contents/ui/launcher/LauncherPanel.qml:697
+msgid "Show as list"
+msgstr "Списком"
+
+#: package/contents/ui/launcher/LauncherPanel.qml:697
+msgid "Show as grid"
+msgstr "Сеткой"
+
+#: package/contents/ui/launcher/LauncherPanel.qml:743
+msgid "Calculator"
+msgstr "Калькулятор"
+
+#: package/contents/ui/launcher/LauncherPanel.qml:749
+msgid "Enter copies the result"
+msgstr "Enter копирует результат"
+
+#: package/contents/ui/launcher/LauncherPanel.qml:809
+msgid "Continue"
+msgstr "Продолжить"
+
+#: package/contents/ui/launcher/LauncherPanel.qml:819
+msgid "%1 · paused"
+msgstr "%1 · пауза"
+
+#: package/contents/ui/launcher/LauncherPanel.qml:819
+msgid "Paused"
+msgstr "Пауза"
+
+#: package/contents/ui/launcher/LauncherPanel.qml:928
+msgid "No results for “%1”"
+msgstr "Ничего не найдено по запросу «%1»"
+
+#: package/contents/ui/launcher/LauncherPanel.qml:950
+msgid "%1 applications"
+msgstr "%1 приложений"
+
+#: package/contents/ui/launcher/LauncherPanel.qml:955
+msgid "Enter"
+msgstr "Enter"
+
+#: package/contents/ui/launcher/LauncherPanel.qml:957
+msgid "launch"
+msgstr "открыть"
+
+#: package/contents/ui/launcher/LauncherPanel.qml:962
+msgid "Esc"
+msgstr "Esc"
+
+#: package/contents/ui/launcher/LauncherPanel.qml:964
+msgid "close"
+msgstr "закрыть"
+
+#: package/contents/ui/launcher/PowerPill.qml:42
+msgid "Lock"
+msgstr "Заблокировать"
+
+#: package/contents/ui/launcher/PowerPill.qml:44
+msgid "Restart"
+msgstr "Перезагрузить"
+
+#: package/contents/ui/launcher/PowerPill.qml:44
+msgid "Restart?"
+msgstr "Перезагрузить?"
+
+#: package/contents/ui/launcher/PowerPill.qml:120
+msgid "Shut down"
+msgstr "Выключить"
+
+#: package/contents/ui/launcher/PowerPill.qml:121
+msgid "Shut down?"
+msgstr "Выключить?"
+
+#: package/contents/ui/main.qml:341
+msgid "Empty note"
+msgstr "Пустая заметка"
+
+#: package/contents/ui/main.qml:642
+msgid "Nothing to save"
+msgstr "Нечего сохранять"
+
+#: package/contents/ui/main.qml:642
+msgid "Open the apps you want in the setup first."
+msgstr "Сначала откройте приложения для набора."
+
+#: package/contents/ui/main.qml:782
+msgid "Add Separator"
+msgstr "Добавить разделитель"
+
+#: package/contents/ui/main.qml:787
+msgid "Widgets…"
+msgstr "Виджеты…"
+
+#: package/contents/ui/main.qml:792
+msgid "Task Manager"
+msgstr "Диспетчер задач"
+
+#: package/contents/ui/main.qml:925 package/contents/ui/main.qml:2180
+msgid "Progress"
+msgstr "Прогресс"
+
+#: package/contents/ui/main.qml:928 package/contents/ui/main.qml:1564
+#: package/contents/ui/popups/JobsPanel.qml:39
+msgid "Jobs"
+msgstr "Задания"
+
+#: package/contents/ui/main.qml:1050
+msgid "Day look"
+msgstr "Дневной вид"
+
+#: package/contents/ui/main.qml:1050
+msgid "Night look"
+msgstr "Ночной вид"
+
+#: package/contents/ui/main.qml:1051
+msgid "Sunrise %1"
+msgstr "Восход %1"
+
+#: package/contents/ui/main.qml:1051
+msgid "Sunset %1"
+msgstr "Закат %1"
+
+#: package/contents/ui/main.qml:1321
+msgid "Start"
+msgstr "Пуск"
+
+#: package/contents/ui/main.qml:1330
+msgid "System Stats"
+msgstr "Система"
+
+#: package/contents/ui/main.qml:1342
+msgid "Now Playing"
+msgstr "Сейчас играет"
+
+#: package/contents/ui/main.qml:1348
+msgid "Spotify"
+msgstr "Spotify"
+
+#: package/contents/ui/main.qml:1450
+msgid "World Clocks"
+msgstr "Мировые часы"
+
+#: package/contents/ui/main.qml:1470
+#: package/contents/ui/popups/GalleryPanel.qml:37
+msgid "Temperature"
+msgstr "Температура"
+
+#: package/contents/ui/main.qml:1481
+msgid "Network"
+msgstr "Сеть"
+
+#: package/contents/ui/main.qml:1524
+msgid "Quick Toggles"
+msgstr "Переключатели"
+
+#: package/contents/ui/main.qml:1544
+#: package/contents/ui/popups/GalleryPanel.qml:42
+msgid "Volume"
+msgstr "Звук"
+
+#: package/contents/ui/main.qml:1554
+#: package/contents/ui/popups/ClipboardPanel.qml:39
+msgid "Clipboard"
+msgstr "Буфер обмена"
+
+#: package/contents/ui/main.qml:1603
+msgid "Recycle Bin"
+msgstr "Корзина"
+
+#: package/contents/ui/main.qml:1629
+msgid "Keyboard layout"
+msgstr "Раскладка"
+
+#: package/contents/ui/main.qml:1637
+msgid "Show Desktop"
+msgstr "Показать рабочий стол"
+
+#: package/contents/ui/main.qml:1653
+msgid "Screenshot Capture"
+msgstr "Снимок экрана"
+
+#: package/contents/ui/main.qml:1670
+msgid "Month Progress"
+msgstr "Прогресс месяца"
+
+#: package/contents/ui/main.qml:1680
+msgid "Day Progress"
+msgstr "Прогресс дня"
+
+#: package/contents/ui/main.qml:1690
+msgid "Year Progress"
+msgstr "Прогресс года"
+
+#: package/contents/ui/main.qml:1730
+msgid "Day Number"
+msgstr "Номер дня"
+
+#: package/contents/ui/main.qml:2130
+msgid "Dock"
+msgstr "Док"
+
+#: package/contents/ui/main.qml:2154
+msgid "Time"
+msgstr "Время"
+
+#: package/contents/ui/main.qml:2184
+msgid "Day"
+msgstr "День"
+
+#: package/contents/ui/main.qml:2185
+msgid "Month"
+msgstr "Месяц"
+
+#: package/contents/ui/main.qml:2186
+msgid "Year"
+msgstr "Год"
+
+#: package/contents/ui/modules/AppsModule.qml:394
+msgid "Close window"
+msgstr "Закрыть окно"
+
+#: package/contents/ui/modules/AppsModule.qml:515
+msgid "New Window"
+msgstr "Новое окно"
+
+#: package/contents/ui/modules/AppsModule.qml:522
+msgid "Recent Files"
+msgstr "Недавние файлы"
+
+#: package/contents/ui/modules/AppsModule.qml:534
+msgid "Unpin from dock"
+msgstr "Открепить от дока"
+
+#: package/contents/ui/modules/AppsModule.qml:534
+msgid "Pin to dock"
+msgstr "Закрепить в доке"
+
+#: package/contents/ui/modules/AppsModule.qml:549
+msgid "Edit Application…"
+msgstr "Изменить приложение…"
+
+#: package/contents/ui/modules/AppsModule.qml:557
+msgid "Move to Desktop"
+msgstr "Переместить на рабочий стол"
+
+#: package/contents/ui/modules/AppsModule.qml:565
+msgid "All Desktops"
+msgstr "Все рабочие столы"
+
+#: package/contents/ui/modules/AppsModule.qml:573
+msgid "New Desktop"
+msgstr "Новый рабочий стол"
+
+#: package/contents/ui/modules/AppsModule.qml:583
+msgid "More"
+msgstr "Ещё"
+
+#: package/contents/ui/modules/AppsModule.qml:590
+msgid "Move"
+msgstr "Переместить"
+
+#: package/contents/ui/modules/AppsModule.qml:596
+msgid "Resize"
+msgstr "Изменить размер"
+
+#: package/contents/ui/modules/AppsModule.qml:603
+msgid "Restore"
+msgstr "Восстановить"
+
+#: package/contents/ui/modules/AppsModule.qml:603
+msgid "Minimize"
+msgstr "Свернуть"
+
+#: package/contents/ui/modules/AppsModule.qml:609
+msgid "Maximize"
+msgstr "Развернуть"
+
+#: package/contents/ui/modules/AppsModule.qml:617
+msgid "Fullscreen"
+msgstr "Во весь экран"
+
+#: package/contents/ui/modules/AppsModule.qml:625
+msgid "Shade"
+msgstr "Свернуть в заголовок"
+
+#: package/contents/ui/modules/AppsModule.qml:634
+msgid "Keep Above Others"
+msgstr "Поверх других окон"
+
+#: package/contents/ui/modules/AppsModule.qml:641
+msgid "Keep Below Others"
+msgstr "Ниже других окон"
+
+#: package/contents/ui/modules/AppsModule.qml:650
+msgid "Close All"
+msgstr "Закрыть все"
+
+#: package/contents/ui/modules/AppsModule.qml:936
+msgid "Show all apps"
+msgstr "Показать все приложения"
+
+#: package/contents/ui/modules/AppsModule.qml:936
+msgid "Hide apps that are not running"
+msgstr "Скрыть незапущенные приложения"
+
+#: package/contents/ui/modules/CalendarModule.qml:34
+msgid "Add a calendar"
+msgstr "Добавить календарь"
+
+#: package/contents/ui/modules/CalendarModule.qml:36
+msgid "No upcoming events"
+msgstr "Нет предстоящих событий"
+
+#: package/contents/ui/modules/CalendarModule.qml:40
+msgid "Widget settings, Calendar"
+msgstr "Настройки виджета, календарь"
+
+#: package/contents/ui/modules/CalendarModule.qml:42
+msgid "Can't read the calendar"
+msgstr "Не удаётся прочитать календарь"
+
+#: package/contents/ui/modules/CalendarModule.qml:42
+msgid "Check the calendar address"
+msgstr "Проверьте адрес календаря"
+
+#: package/contents/ui/modules/CalendarModule.qml:44
+msgid "Nothing in the next 60 days"
+msgstr "В ближайшие 60 дней ничего нет"
+
+#: package/contents/ui/modules/CalendarModule.qml:53
+msgid "in %1"
+msgstr "через %1"
+
+#: package/contents/ui/modules/CalendarModule.qml:56
+msgid "today"
+msgstr "сегодня"
+
+#: package/contents/ui/modules/CalendarModule.qml:56
+msgid "Due %1"
+msgstr "Срок %1"
+
+#: package/contents/ui/modules/ClaudeUsageModule.qml:45
+msgid "Sign in with `claude` to see usage"
+msgstr "Войдите через `claude`, чтобы видеть расход"
+
+#: package/contents/ui/modules/ClaudeUsageModule.qml:46
+msgid "Claude login expired: run `claude` once"
+msgstr "Сеанс Claude истёк: запустите `claude`"
+
+#: package/contents/ui/modules/ClaudeUsageModule.qml:47
+msgid "Rate limited, showing last numbers"
+msgstr "Превышен лимит запросов, показаны последние данные"
+
+#: package/contents/ui/modules/ClaudeUsageModule.qml:48
+msgid "Offline, showing last numbers"
+msgstr "Нет связи, показаны последние данные"
+
+#: package/contents/ui/modules/ClaudeUsageModule.qml:49
+msgid "Claude is not answering"
+msgstr "Claude не отвечает"
+
+#: package/contents/ui/modules/ClaudeUsageModule.qml:50
+msgid "Unexpected answer from Claude"
+msgstr "Неожиданный ответ Claude"
+
+#: package/contents/ui/modules/ClaudeUsageModule.qml:62
+msgid "5h resets in %1"
+msgstr "5 ч сбросятся через %1"
+
+#: package/contents/ui/modules/ClaudeUsageModule.qml:63
+msgid "Week resets in %1"
+msgstr "Неделя сбросится через %1"
+
+#: package/contents/ui/modules/ClockStylesModule.qml:116
+msgid "Tomorrow"
+msgstr "Завтра"
+
+#: package/contents/ui/modules/ClockStylesModule.qml:116
+msgid "Yesterday"
+msgstr "Вчера"
+
+#: package/contents/ui/modules/JobsModule.qml:124
+msgid "Copy file"
+msgstr "Копировать файл"
+
+#: package/contents/ui/modules/JobsModule.qml:139
+#: package/contents/ui/popups/JobsPanel.qml:123
+msgid "Resume"
+msgstr "Продолжить"
+
+#: package/contents/ui/modules/JobsModule.qml:153
+msgid "Show all jobs"
+msgstr "Показать все задания"
+
+#: package/contents/ui/modules/JobsModule.qml:198
+#: package/contents/ui/popups/JobsPanel.qml:159
+msgid "Finished"
+msgstr "Завершено"
+
+#: package/contents/ui/modules/MediaFaces.qml:88
+#: package/contents/ui/modules/MediaModule.qml:144
+msgid "Nothing playing"
+msgstr "Ничего не воспроизводится"
+
+#: package/contents/ui/modules/MediaFaces.qml:88
+#: package/contents/ui/modules/MediaModule.qml:144
+msgid "No player"
+msgstr "Нет плеера"
+
+#: package/contents/ui/modules/MediaModule.qml:152
+msgid "Click to open"
+msgstr "Нажмите, чтобы открыть"
+
+#: package/contents/ui/modules/MediaModule.qml:277
+msgid "Follow automatically"
+msgstr "Следовать автоматически"
+
+#: package/contents/ui/modules/MediaModule.qml:284
+msgid "Pause all"
+msgstr "Приостановить всё"
+
+#: package/contents/ui/modules/MicrophoneModule.qml:56
+#: package/contents/ui/modules/VolumeModule.qml:82
+msgid "Speakers"
+msgstr "Динамики"
+
+#: package/contents/ui/modules/NotesModule.qml:21
+msgid "Click to write"
+msgstr "Нажмите, чтобы написать"
+
+#: package/contents/ui/modules/NotificationsModule.qml:60
+msgid "Turn Off Do Not Disturb"
+msgstr "Выключить «Не беспокоить»"
+
+#: package/contents/ui/modules/NotificationsModule.qml:72
+msgid "For 1 Hour"
+msgstr "На 1 час"
+
+#: package/contents/ui/modules/NotificationsModule.qml:76
+msgid "For 4 Hours"
+msgstr "На 4 часа"
+
+#: package/contents/ui/modules/NotificationsModule.qml:80
+msgid "Until Tomorrow"
+msgstr "До завтра"
+
+#: package/contents/ui/modules/NotificationsModule.qml:84
+msgid "Until Turned Off"
+msgstr "До отключения"
+
+#: package/contents/ui/modules/NotificationsModule.qml:91
+msgid "Clear All Notifications"
+msgstr "Очистить все уведомления"
+
+#: package/contents/ui/modules/ScreenshotModule.qml:15
+msgid "Active window"
+msgstr "Активное окно"
+
+#: package/contents/ui/modules/ScreenshotModule.qml:16
+msgid "Region"
+msgstr "Область"
+
+#: package/contents/ui/modules/ScreenshotModule.qml:17
+msgid "Full screen"
+msgstr "Весь экран"
+
+#: package/contents/ui/modules/ScriptModule.qml:99
+msgid "No command"
+msgstr "Команда не задана"
+
+#: package/contents/ui/modules/ScriptModule.qml:100
+msgid "Timed out"
+msgstr "Превышено время ожидания"
+
+#: package/contents/ui/modules/ScriptModule.qml:100
+msgid "Error"
+msgstr "Ошибка"
+
+#: package/contents/ui/modules/ScriptModule.qml:111
+msgid "Exit code %1"
+msgstr "Код выхода %1"
+
+#: package/contents/ui/modules/StatsModule.qml:37
+#: package/contents/ui/popups/StatsPanel.qml:159
+msgid "CPU"
+msgstr "ЦП"
+
+#: package/contents/ui/modules/StatsModule.qml:43
+msgid "RAM"
+msgstr "ОЗУ"
+
+#: package/contents/ui/modules/StorageModule.qml:72
+msgid "free of %1 GB"
+msgstr "свободно из %1 ГБ"
+
+#: package/contents/ui/modules/TopProcessModule.qml:55
+msgid "Top CPU"
+msgstr "По ЦП"
+
+#: package/contents/ui/modules/TopProcessModule.qml:55
+msgid "Top RAM"
+msgstr "По ОЗУ"
+
+#: package/contents/ui/modules/TrayModule.qml:98
+msgid "Back"
+msgstr "Назад"
+
+#: package/contents/ui/popups/AudioPanel.qml:66
+msgid "Unknown"
+msgstr "Неизвестно"
+
+#: package/contents/ui/popups/AudioPanel.qml:156
+msgid "Default"
+msgstr "По умолчанию"
+
+#: package/contents/ui/popups/AudioPanel.qml:168
+msgid "Unmute"
+msgstr "Включить звук"
+
+#: package/contents/ui/popups/AudioPanel.qml:228
+msgid "Applications"
+msgstr "Приложения"
+
+#: package/contents/ui/popups/AudioPanel.qml:273
+msgid "Nothing is playing"
+msgstr "Ничего не воспроизводится"
+
+#: package/contents/ui/popups/CalendarPanel.qml:32
+msgid "Events"
+msgstr "События"
+
+#: package/contents/ui/popups/CalendarPanel.qml:34
+msgid "Due dates"
+msgstr "Сроки"
+
+#: package/contents/ui/popups/CalendarPanel.qml:378
+msgid "%1 event"
+msgid_plural "%1 events"
+msgstr[0] "%1 событие"
+msgstr[1] "%1 события"
+msgstr[2] "%1 событий"
+
+
+#: package/contents/ui/popups/CalendarPanel.qml:390
+msgid "Add a calendar in the widget settings, Calendar."
+msgstr "Добавьте календарь в настройках виджета «Календарь»."
+
+#: package/contents/ui/popups/CalendarPanel.qml:391
+msgid "Loading…"
+msgstr "Загрузка…"
+
+#: package/contents/ui/popups/CalendarPanel.qml:392
+msgid "Can't read the calendar. Check its address."
+msgstr "Не удаётся прочитать календарь. Проверьте его адрес."
+
+#: package/contents/ui/popups/CalendarPanel.qml:393
+msgid "Nothing on this day."
+msgstr "В этот день ничего нет."
+
+#: package/contents/ui/popups/ClipboardPanel.qml:45
+msgid "Clear history"
+msgstr "Очистить историю"
+
+#: package/contents/ui/popups/ClipboardPanel.qml:56
+msgid "Search history"
+msgstr "Поиск в истории"
+
+#: package/contents/ui/popups/ClipboardPanel.qml:155
+msgid "Copied"
+msgstr "Скопировано"
+
+#: package/contents/ui/popups/ClipboardPanel.qml:172
+#: package/contents/ui/settings/StringListEditor.qml:126
+msgid "Remove"
+msgstr "Удалить"
+
+#: package/contents/ui/popups/ClipboardPanel.qml:190
+msgid "Nothing matches"
+msgstr "Ничего не найдено"
+
+#: package/contents/ui/popups/ClipboardPanel.qml:190
+msgid "Clipboard is empty"
+msgstr "Буфер обмена пуст"
+
+#: package/contents/ui/popups/ClipboardPanel.qml:191
+msgid "Things you copy show up here"
+msgstr "Здесь появится то, что вы копируете"
+
+#: package/contents/ui/popups/GalleryPanel.qml:49
+msgid "App launcher"
+msgstr "Меню приложений"
+
+#: package/contents/ui/popups/GalleryPanel.qml:61
+msgid "Screenshot"
+msgstr "Снимок экрана"
+
+#: package/contents/ui/popups/GalleryPanel.qml:65
+msgid "All"
+msgstr "Все"
+
+#: package/contents/ui/popups/GalleryPanel.qml:66
+msgid "Clocks"
+msgstr "Часы"
+
+#: package/contents/ui/popups/GalleryPanel.qml:69
+msgid "Apps & Media"
+msgstr "Приложения и медиа"
+
+#: package/contents/ui/popups/GalleryPanel.qml:101
+msgid "Widgets"
+msgstr "Виджеты"
+
+#: package/contents/ui/popups/GalleryPanel.qml:114
+msgid "%1 in bar"
+msgstr "%1 на панели"
+
+#: package/contents/ui/popups/JobsPanel.qml:82
+#: package/contents/ui/popups/StatsPanel.qml:176
+msgid "%1 of %2"
+msgstr "%1 из %2"
+
+#: package/contents/ui/popups/JobsPanel.qml:84
+msgid "%1/s"
+msgstr "%1/с"
+
+#: package/contents/ui/popups/JobsPanel.qml:86
+msgid "%1 of %2 files"
+msgstr "%1 из %2 файлов"
+
+#: package/contents/ui/popups/JobsPanel.qml:87
+msgid "%1 of %2 items"
+msgstr "%1 из %2 элементов"
+
+#: package/contents/ui/popups/JobsPanel.qml:89
+msgid "%1 left"
+msgstr "осталось %1"
+
+#: package/contents/ui/popups/JobsPanel.qml:143
+msgid "Stop"
+msgstr "Остановить"
+
+#: package/contents/ui/popups/JobsPanel.qml:160
+#, javascript-format
+msgid "Paused at %1%"
+msgstr "Пауза на %1%"
+
+#: package/contents/ui/popups/JobsPanel.qml:161
+#, javascript-format
+msgid "%1%"
+msgstr "%1%"
+
+#: package/contents/ui/popups/JobsPanel.qml:185
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: package/contents/ui/popups/JobsPanel.qml:200
+msgid "No jobs running"
+msgstr "Задания не выполняются"
+
+#: package/contents/ui/popups/NotesPanel.qml:77
+#: package/contents/ui/popups/NotesPanel.qml:85
+msgid "New note"
+msgstr "Новая заметка"
+
+#: package/contents/ui/popups/NotesPanel.qml:174
+msgid "Start writing"
+msgstr "Начните печатать"
+
+#: package/contents/ui/popups/NotesPanel.qml:189
+msgid "Note deleted"
+msgstr "Заметка удалена"
+
+#: package/contents/ui/popups/NotesPanel.qml:190
+msgid "%1 word"
+msgid_plural "%1 words"
+msgstr[0] "%1 слово"
+msgstr[1] "%1 слова"
+msgstr[2] "%1 слов"
+
+
+#: package/contents/ui/popups/NotesPanel.qml:197
+msgid "Undo"
+msgstr "Отменить"
+
+#: package/contents/ui/popups/NotesPanel.qml:207
+#: package/contents/ui/popups/NotesPanel.qml:218
+msgid "Delete note"
+msgstr "Удалить заметку"
+
+#: package/contents/ui/popups/NotificationsPanel.qml:75
+msgid "Clear all"
+msgstr "Очистить всё"
+
+#: package/contents/ui/popups/NotificationsPanel.qml:81
+msgid "Notification settings"
+msgstr "Настройки уведомлений"
+
+#: package/contents/ui/popups/NotificationsPanel.qml:95
+msgid "Another program owns the notification server, so notifications go there instead."
+msgstr "Сервер уведомлений занят другой программой, поэтому уведомления идут туда."
+
+#: package/contents/ui/popups/NotificationsPanel.qml:148
+msgid "No notifications"
+msgstr "Нет уведомлений"
+
+#: package/contents/ui/popups/NotificationsPanel.qml:149
+msgid "Do Not Disturb is on"
+msgstr "Включён режим «Не беспокоить»"
+
+#: package/contents/ui/popups/StatsPanel.qml:149
+msgid "Open System Monitor"
+msgstr "Открыть системный монитор"
+
+#: package/contents/ui/popups/StatsPanel.qml:166
+msgid "Memory"
+msgstr "Память"
+
+#: package/contents/ui/popups/StatsPanel.qml:173
+msgid "Disk"
+msgstr "Диск"
+
+#: package/contents/ui/popups/TodosPanel.qml:171
+msgid "%1 of %2 done"
+msgstr "%1 из %2 готово"
+
+#: package/contents/ui/popups/TodosPanel.qml:217
+msgid "All done"
+msgstr "Всё готово"
+
+#: package/contents/ui/popups/TodosPanel.qml:217
+msgid "Nothing to do"
+msgstr "Нет задач"
+
+#: package/contents/ui/popups/TodosPanel.qml:224
+msgid "Type below and press Enter."
+msgstr "Введите ниже и нажмите Enter."
+
+#: package/contents/ui/popups/TodosPanel.qml:272
+msgid "Completed (%1)"
+msgstr "Выполнено (%1)"
+
+#: package/contents/ui/popups/TodosPanel.qml:299
+msgid "Add a todo"
+msgstr "Добавить задачу"
+
+#: package/contents/ui/popups/WeatherPanel.qml:26
+msgid "Extreme"
+msgstr "Чрезвычайный"
+
+#: package/contents/ui/popups/WeatherPanel.qml:27
+msgid "Very high"
+msgstr "Очень высокий"
+
+#: package/contents/ui/popups/WeatherPanel.qml:28
+msgid "High"
+msgstr "Высокий"
+
+#: package/contents/ui/popups/WeatherPanel.qml:29
+msgid "Moderate"
+msgstr "Умеренный"
+
+#: package/contents/ui/popups/WeatherPanel.qml:30
+msgid "Low"
+msgstr "Низкий"
+
+#: package/contents/ui/popups/WeatherPanel.qml:47
+msgid "Rain likely from %1, %2% chance. Take an umbrella if you head out."
+msgstr "Возможен дождь с %1, вероятность %2%. Возьмите зонт, если выходите."
+
+#: package/contents/ui/popups/WeatherPanel.qml:49
+msgid "No rain expected in the next %1 hours."
+msgstr "В ближайшие %1 ч дождь не ожидается."
+
+#: package/contents/ui/popups/WeatherPanel.qml:90
+msgid "H %1° L %2°"
+msgstr "Д %1° Н %2°"
+
+#: package/contents/ui/popups/WeatherPanel.qml:98
+msgid "Sunrise %1  ·  Sunset %2"
+msgstr "Восход %1  ·  Закат %2"
+
+#: package/contents/ui/popups/WeatherPanel.qml:108
+msgid "UV"
+msgstr "УФ"
+
+#: package/contents/ui/popups/WeatherPanel.qml:110
+msgid "UV index: %1"
+msgstr "УФ-индекс: %1"
+
+#: package/contents/ui/popups/WeatherPanel.qml:273
+msgid "Weather is not available right now."
+msgstr "Погода сейчас недоступна."
+
+#: package/contents/ui/settings/StringListEditor.qml:30
+msgid "Already in the list"
+msgstr "Уже в списке"
+
+#: package/contents/ui/settings/StringListEditor.qml:111
+msgid "Move up"
+msgstr "Выше"
+
+#: package/contents/ui/settings/StringListEditor.qml:119
+msgid "Move down"
+msgstr "Ниже"
+
+#: package/contents/ui/settings/StringListEditor.qml:162
+msgid "Add"
+msgstr "Добавить"

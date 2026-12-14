@@ -4,3 +4,4 @@ dockyard.plasmoid
 mockups/kde-connect/
 __pycache__/
 *.pyc
+package/translations/
