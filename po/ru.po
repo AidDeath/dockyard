@@ -1987,7 +1987,7 @@ msgstr "Выключить…"
 
 #: package/contents/ui/launcher/LauncherPanel.qml:635
 msgid "Search apps or type a sum"
-msgstr "Поиск приложений или пример: 2+2"
+msgstr "Поиск приложений"
 
 #: package/contents/ui/launcher/LauncherPanel.qml:697
 msgid "Show as list"
