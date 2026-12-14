@@ -102,7 +102,9 @@ Item {
     }
     function cellWidth(rowWidth) {
         const n = gridColumns(rowWidth);
-        return Math.floor((rowWidth - cellSpacing * (n - 1)) / n);
+        // Never negative: called before the row it belongs to has been laid out (width 0),
+        // a negative width makes the Flow reflow itself in a loop.
+        return Math.max(1, Math.floor((rowWidth - cellSpacing * (n - 1)) / n));
     }
     // Shared radii and font sizes, from the launcher mockup.
     readonly property int railRadius: Math.round(Kirigami.Units.gridUnit * 0.55)
@@ -299,6 +301,7 @@ Item {
     }
     // The click that dismisses the menu can land on an app below it; that click must not launch.
     property double menuClosedAt: 0
+
     function canLaunch() {
         return appMenu.status === PlasmaExtras.Menu.Closed && Date.now() - menuClosedAt > 400;
     }
@@ -314,7 +317,6 @@ Item {
         else
             appMenu.open(x, y);
     }
-
 
         Layout.preferredWidth: Kirigami.Units.gridUnit * 42
         Layout.preferredHeight: Kirigami.Units.gridUnit * 24
@@ -701,13 +703,21 @@ Item {
                 }
 
                 QQC2.ScrollView {
+                    id: rightScroll
                     Layout.fillWidth: true
                     Layout.fillHeight: true
-                    contentWidth: availableWidth
+                    // The content is as wide as the scroll view itself, not as wide as the
+                    // flickable inside it. The flickable is narrowed by its vertical scrollbar,
+                    // so binding the grid to it made the grid reflow whenever the bar appeared
+                    // or disappeared: a polish loop that pegs the GUI thread. The section's
+                    // right margin keeps the last column clear of the bar.
+                    contentWidth: width
+                    QQC2.ScrollBar.horizontal.policy: QQC2.ScrollBar.AlwaysOff
                     clip: true
 
                     ColumnLayout {
-                        width: parent.width
+                        id: rightContent
+                        width: rightScroll.width
                         spacing: 2
 
                         // Calculator, unit converter and shell results from KRunner.
@@ -831,24 +841,38 @@ Item {
                                 required property int index
                                 readonly property var apps: model.display !== "" ? cats.modelForRow(index) : null
                                 readonly property bool wanted: panel.searching || panel.view === "all" || panel.view === index
+                                // A stable row width, taken from the scroll view rather than from the
+                                // Flow. The Flow's own width is 0 until it is laid out, and buttons
+                                // created before that got a negative width, which reflowed it forever.
+                                readonly property real gridWidth: Math.max(1, rightScroll.width - Kirigami.Units.largeSpacing * 3.5)
 
-                                visible: wanted && apps !== null && visibleCount > 0
-                                Layout.fillWidth: true
-                                Layout.leftMargin: Kirigami.Units.largeSpacing * 2
-                                Layout.rightMargin: Kirigami.Units.largeSpacing * 1.5
-                                Layout.preferredHeight: visible ? implicitHeight : 0
-
-                                property int visibleCount: 0
+                                // How many buttons match the query. Recomputed only from outside a
+                                // layout pass: counting children and flipping `visible` while the
+                                // Flow is polishing re-enters polish and loops forever
+                                // ("Flow called polish() inside updatePolish() of Flow"), freezing
+                                // plasmashell. -1 until the first count so the section can show.
+                                property int matchCount: -1
                                 function recount() {
                                     let n = 0;
-                                    // Count matches, not `visible`: a hidden section makes every
-                                    // button invisible, so it could never be shown again.
                                     for (let i = 0; i < flow.children.length; i++) {
                                         if (flow.children[i].objectName === "app" && flow.children[i].hit)
                                             n++;
                                     }
-                                    visibleCount = n;
+                                    matchCount = n;
                                 }
+                                // The query changes on typing, never during layout; count once the
+                                // new `hit` values have been applied.
+                                Connections {
+                                    target: panel
+                                    function onQueryChanged() { Qt.callLater(section.recount); }
+                                }
+
+                                // A category shows when it is wanted and, while searching, has a
+                                // match. Hiding it never depends on items created during layout.
+                                visible: wanted && apps !== null && (!panel.searching || matchCount !== 0)
+                                Layout.fillWidth: true
+                                Layout.leftMargin: Kirigami.Units.largeSpacing * 2
+                                Layout.rightMargin: Kirigami.Units.largeSpacing * 1.5
 
                                 Heading {
                                     text: section.model.display
@@ -858,7 +882,6 @@ Item {
                                     id: flow
                                     Layout.fillWidth: true
                                     spacing: panel.cellSpacing
-                                    onChildrenChanged: section.recount()
 
                                     Repeater {
                                         model: section.wanted ? section.apps : null
@@ -869,10 +892,11 @@ Item {
                                             objectName: "app"
                                             readonly property bool hit: panel.matches(model.display)
                                             visible: hit
-                                            onHitChanged: section.recount()
                                             listMode: !panel.cfg.launcherGridView
-                                            width: listMode ? flow.width : panel.cellWidth(flow.width)
-                                            height: visible ? implicitHeight : 0
+                                            width: listMode ? section.gridWidth : panel.cellWidth(section.gridWidth)
+                                            // A Flow skips invisible children; the height still has to
+                                            // be explicit, since Flow is not a Layout.
+                                            height: implicitHeight
                                             iconSource: model.decoration
                                             label: model.display
                                             note: model.description || ""
