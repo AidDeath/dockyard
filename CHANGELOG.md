@@ -6,6 +6,7 @@ Notable changes to Dockyard. Newest first.
 
 ### Added
 
+- Drag an app icon out of the dock: pulling it away from the icon row hands its `.desktop` to the desktop, a file manager or another panel (`text/uri-list`). Dragging inside the row still reorders the icons.
 - Russian translation of the dock, the launcher and the widget settings pages. Translations live in `po/` and are compiled into the package (`package/contents/locale/<lang>/LC_MESSAGES/`); `Messages.sh` extracts the strings with `xgettext`, `install.sh` and `build-plasmoid.sh` run `build-translations.sh`. The Settings app (`settings/`) is not translated yet.
 - Dashboard right-click menus: a pinned app offers Open and Unpin (the dock's app row follows), an App Setup offers Run, Rename and Delete, a recent file offers Open, Open containing folder, Copy path and Remove from recent, and the Continue listening card offers Play or Pause, Next, Previous and Open player. Left-clicking that card's art or title brings the player forward.
 - New event: a "+" on the dashboard's Today card asks for a title, date and times, then opens Google Calendar's create-event page with them filled in. Press Save there. The dock cannot write to Google Calendar itself, and an iCal link is read-only.
