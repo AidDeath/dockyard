@@ -370,6 +370,15 @@ PlasmoidItem {
     // True only when a Task Manager applet was found and its list is in use. With none
     // found the dock falls back to appLaunchers, which is then ours to write.
     readonly property bool launchersFromTaskManager: followTaskManager && taskManagerLaunchers !== ""
+    // While the dock follows the Task Manager, a pin or unpin must also be written to that
+    // applet's own launcher list, or the next poll drops the change.
+    readonly property string taskManagerEditScript: Qt.resolvedUrl("../scripts/taskmanager-launcher-edit.sh").toString().replace("file://", "")
+    function shq(text) {
+        return "'" + String(text).replace(/'/g, "'\\''") + "'";
+    }
+    ShellRunner {
+        id: taskManagerEditor
+    }
     readonly property var appLaunchers: (launchersFromTaskManager ? taskManagerLaunchers : cfg.appLaunchers).split(",").map(s => s.trim()).filter(s => s !== "")
 
     ShellRunner {
@@ -1371,8 +1380,13 @@ PlasmoidItem {
                     peek: root.cfg.peekWindows
                     dockActions: Plasmoid.contextualActions
                     onPinChanged: (id, pinned) => {
-                        if (root.launchersFromTaskManager || id === "")
+                        if (id === "")
                             return;
+                        if (root.launchersFromTaskManager) {
+                            taskManagerEditor.run("sh " + root.shq(root.taskManagerEditScript) + " "
+                                + (pinned ? "add" : "remove") + " " + root.shq(id));
+                            return;
+                        }
                         const docked = tasksLoader.item.launcherList;
                         Plasmoid.configuration.appLaunchers = docked.join(",");
                         const favs = root.cfg.launcherFavorites.split(",").map(s => s.trim()).filter(s => s !== "");

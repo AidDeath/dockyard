@@ -22,6 +22,27 @@ QQC2.AbstractButton {
     // Set by the launcher on the first search match, so Enter launches it.
     property bool searchHit: false
     readonly property bool selected: app.visualFocus || app.activeFocus || app.searchHit
+    // Dragging the app out of the launcher. The launcher resolves `dragEntry` to a real
+    // .desktop path and then flips `dragActive`, which starts the platform drag.
+    property string dragEntry: ""
+    property string dragUrl: ""
+    property bool dragActive: false
+    property string dragImage: ""
+
+    signal dragRequested()
+    signal dragFinished()
+
+    Drag.active: app.dragActive
+    Drag.dragType: Drag.Automatic
+    Drag.supportedActions: Qt.CopyAction | Qt.LinkAction
+    Drag.mimeData: app.dragUrl !== "" ? ({ "text/uri-list": app.dragUrl, "text/plain": app.label }) : ({})
+    Drag.imageSource: app.dragImage
+    Drag.hotSpot.x: Math.round(app.width / 2)
+    Drag.hotSpot.y: Math.round(app.height / 2)
+    Drag.onDragFinished: {
+        app.dragActive = false;
+        app.dragFinished();
+    }
 
     signal launched()
     // x and y are in this button's own coordinates.
@@ -79,6 +100,7 @@ QQC2.AbstractButton {
             color: Qt.alpha(Kirigami.Theme.textColor, 0.06)
 
             Kirigami.Icon {
+                id: iconItem
                 anchors.centerIn: parent
                 width: app.iconSize
                 height: app.iconSize
@@ -103,6 +125,24 @@ QQC2.AbstractButton {
             elide: Text.ElideRight
             horizontalAlignment: Text.AlignRight
             font.pixelSize: Math.round(Kirigami.Units.gridUnit * 0.6)
+        }
+    }
+
+    // Dragging away from the button starts a drag out of the launcher; a tap still launches.
+    DragHandler {
+        id: dragHandler
+        target: null
+        enabled: app.dragEntry !== ""
+        acceptedButtons: Qt.LeftButton
+        dragThreshold: Kirigami.Units.gridUnit * 0.6
+        onActiveChanged: {
+            if (!active)
+                return;
+            iconItem.grabToImage(result => {
+                if (dragHandler.active)
+                    app.dragImage = result.url;
+            });
+            app.dragRequested();
         }
     }
 

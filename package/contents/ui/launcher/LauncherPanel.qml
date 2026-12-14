@@ -295,6 +295,26 @@ Item {
     function quote(t) {
         return "'" + String(t).replace(/'/g, "'\\''") + "'";
     }
+    // Dragging an app out of the launcher: resolve its launcher entry to the real
+    // .desktop path, then let the button start the platform drag with it.
+    readonly property string desktopFileScript: Qt.resolvedUrl("../../scripts/desktop-file.sh").toString().replace("file://", "")
+    property var dragSource: null
+    function startDragOut(item) {
+        if (!item || item.dragEntry === "")
+            return;
+        dragSource = item;
+        dragFiles.run("sh " + quote(desktopFileScript) + " " + quote(item.dragEntry));
+    }
+    ShellRunner {
+        id: dragFiles
+        onFinished: (cmd, out) => {
+            const path = out.trim().split("\n")[0];
+            if (panel.dragSource && path !== "") {
+                panel.dragSource.dragUrl = "file://" + path;
+                panel.dragSource.dragActive = true;
+            }
+        }
+    }
     ShellRunner {
         id: detector
         onFinished: (cmd, out) => {
@@ -791,8 +811,11 @@ Item {
                                     model: favs
 
                                     AppButton {
+                                        id: pinButton
                                         required property var model
                                         required property int index
+                                        dragEntry: model.favoriteId ?? pinId
+                                        onDragRequested: panel.startDragOut(pinButton)
                                         listMode: !panel.cfg.launcherGridView
                                         width: listMode ? pinFlow.width : panel.cellWidth(pinFlow.width)
                                         iconSource: model.decoration
@@ -900,9 +923,12 @@ Item {
                                         model: section.wanted ? section.apps : null
 
                                         AppButton {
+                                            id: appButton
                                             required property var model
                                             required property int index
                                             objectName: "app"
+                                            dragEntry: model.favoriteId ?? ""
+                                            onDragRequested: panel.startDragOut(appButton)
                                             readonly property bool hit: panel.matches(model.display)
                                             visible: hit
                                             listMode: !panel.cfg.launcherGridView
