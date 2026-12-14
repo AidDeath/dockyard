@@ -29,25 +29,6 @@ Item {
     // theme name changes, iconReload blanks every icon source for a tick so they resolve again.
     property bool iconReload: false
     property string iconTheme: ""
-
-    // Dragging an icon out of the dock. The reorder handler below starts a platform drag
-    // once the pointer leaves the row, handing the app's .desktop to the drop target.
-    property bool dragOut: false
-    property string dragOutUrl: ""
-    readonly property string desktopFileScript: Qt.resolvedUrl("../../scripts/desktop-file.sh").toString().replace("file://", "")
-    function shq(text) {
-        return "'" + String(text).replace(/'/g, "'\\''") + "'";
-    }
-    function prepareDragOut(entry) {
-        dragOutUrl = "";
-        if (entry === "")
-            return;
-        desktopFile.run("sh " + shq(desktopFileScript) + " " + shq(entry));
-    }
-    ShellRunner {
-        id: desktopFile
-        onFinished: (cmd, out) => apps.dragOutUrl = out.trim().split("\n")[0]
-    }
     // How many pinned-but-not-running icons there are; the chevron shows only if some.
     property int launcherRows: 0
     readonly property bool canCollapse: launcherRows > 0
@@ -765,13 +746,7 @@ Item {
     DropArea {
         anchors.fill: parent
         keys: ["text/uri-list"]
-        onEntered: drag => { if (apps.dragOut) drag.accept(Qt.IgnoreAction); }
         onDropped: drop => {
-            if (apps.dragOut) {
-                // Dropping our own icon back on the dock is not a pin.
-                drop.accept(Qt.IgnoreAction);
-                return;
-            }
             if (drop.hasUrls && apps.pinUrls(drop.urls))
                 drop.accept(Qt.CopyAction);
         }
@@ -791,24 +766,6 @@ Item {
 
                 required property int index
                 required property var model
-
-                // Drag out of the dock; started by the reorder handler below.
-                property bool dragOutStarted: false
-                property bool dragOutActive: false
-                property string dragOutImage: ""
-
-                Drag.active: app.dragOutActive
-                Drag.dragType: Drag.Automatic
-                Drag.supportedActions: Qt.CopyAction | Qt.LinkAction
-                Drag.mimeData: ({ "text/uri-list": apps.dragOutUrl, "text/plain": app.model.AppName || "" })
-                Drag.imageSource: app.dragOutImage
-                Drag.hotSpot.x: Math.round(apps.iconSize / 2)
-                Drag.hotSpot.y: Math.round(apps.iconSize / 2)
-                Drag.onDragFinished: {
-                    app.dragOutActive = false;
-                    app.dragOutStarted = false;
-                    apps.dragOut = false;
-                }
 
                 width: apps.iconSize
                 height: apps.height
@@ -857,7 +814,6 @@ Item {
                 }
 
                 Kirigami.Icon {
-                    id: iconItem
                     anchors.centerIn: parent
                     width: apps.iconSize
                     height: apps.iconSize
@@ -900,37 +856,19 @@ Item {
 
                     onActiveChanged: {
                         apps.dragging = active;
-                        if (active) {
+                        if (active)
                             apps.hideTip();
-                            app.dragOutStarted = false;
-                            // Resolved now, so it is ready by the time the pointer leaves.
-                            apps.prepareDragOut(String(app.model.LauncherUrlWithoutIcon || app.model.LauncherUrl || ""));
-                            iconItem.grabToImage(result => {
-                                if (reorder.active)
-                                    app.dragOutImage = result.url;
-                            });
-                        } else if (!app.dragOutStarted) {
+                        else {
                             // move() only reorders the view; this writes the new pin
                             // order into launcherList, which main.qml then saves.
-                            // A drag out of the dock is not a reorder.
                             apps.tasks.syncLaunchers();
                             apps.moved();
                         }
                     }
                     onCentroidChanged: {
-                        if (!active || app.dragOutStarted)
+                        if (!active)
                             return;
                         const p = app.mapToItem(row, centroid.position.x, centroid.position.y);
-                        // Pulled away from the row: hand the app to the desktop or a file
-                        // manager. Inside the row the same press reorders the icons.
-                        const away = p.y < -Kirigami.Units.gridUnit * 1.5
-                            || p.y > row.height + Kirigami.Units.gridUnit * 1.5;
-                        if (away && apps.dragOutUrl !== "") {
-                            app.dragOutStarted = true;
-                            app.dragOutActive = true;
-                            apps.dragOut = true;
-                            return;
-                        }
                         const other = row.childAt(p.x, p.y);
                         if (!other || other === app || other.index === undefined)
                             return;
@@ -967,12 +905,7 @@ Item {
                 // running app raises its window.
                 DropArea {
                     anchors.fill: parent
-                    onEntered: drag => { if (apps.dragOut) drag.accept(Qt.IgnoreAction); }
                     onDropped: drop => {
-                        if (apps.dragOut) {
-                            drop.accept(Qt.IgnoreAction);
-                            return;
-                        }
                         if (drop.hasUrls && !apps.pinUrls(drop.urls))
                             apps.tasks.requestOpenUrls(apps.tasks.makeModelIndex(app.index), drop.urls);
                         drop.accept();
