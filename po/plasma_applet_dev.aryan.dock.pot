@@ -1954,7 +1954,7 @@ msgid "Enter copies the result"
 msgstr ""
 
 #: package/contents/ui/launcher/LauncherPanel.qml:809
-msgid "Continue"
+msgid "Recent"
 msgstr ""
 
 #: package/contents/ui/launcher/LauncherPanel.qml:819

@@ -806,7 +806,7 @@ Item {
                                 }
                             }
 
-                            Heading { text: i18n("Continue"); visible: recent.count > 0 || panel.pausedPlayer !== null }
+                            Heading { text: i18n("Recent"); visible: recent.count > 0 || panel.pausedPlayer !== null }
                             // A paused track comes first: one tap plays it again.
                             AppButton {
                                 visible: panel.pausedPlayer !== null

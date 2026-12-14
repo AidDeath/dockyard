@@ -326,12 +326,29 @@ msgid "Solid instead of frosted glass"
 msgstr "Сплошная вместо матового стекла"
 
 #: package/contents/ui/configAppearance.qml:46
-msgid "Changes the dock bar when it is a desktop widget, and switches the Glass Plasma theme to Glass (opaque) if that is your theme. Run install-all.sh once to install both."
-msgstr "Меняет панель дока, когда он размещён как виджет рабочего стола, и переключает тему Plasma «Glass» на «Glass (opaque)», если используется она. Запустите install-all.sh один раз, чтобы установить обе."
+msgid ""
+"Changes the dock bar when it is a desktop widget, and switches the Glass "
+"Plasma theme to Glass (opaque) if that is your theme. Run install-all.sh "
+"once to install both."
+msgstr ""
+"Меняет панель дока, когда он размещён как виджет рабочего стола, и "
+"переключает тему Plasma «Glass» на «Glass (opaque)», если используется она. "
+"Запустите install-all.sh один раз, чтобы установить обе."
 
 #: package/contents/ui/configAppearance.qml:51
-msgid "Islands split the dock into floating pills. Right-click the dock and choose Add Separator to split a pill, drag a separator to move the gap, right-click it to remove it. In Bar mode separators show as thin dividers. Switches the Glass Plasma theme to a variant with no panel background, if Glass is your theme."
-msgstr "«Острова» делят док на отдельные плавающие капсулы. Щёлкните по доку правой кнопкой и выберите «Добавить разделитель», чтобы разделить капсулу; перетащите разделитель, чтобы сдвинуть промежуток; щёлкните по нему правой кнопкой, чтобы убрать. В режиме «Панель» разделители выглядят как тонкие линии. Переключает тему Plasma «Glass» на вариант без фона панели, если используется «Glass»."
+msgid ""
+"Islands split the dock into floating pills. Right-click the dock and choose "
+"Add Separator to split a pill, drag a separator to move the gap, right-click "
+"it to remove it. In Bar mode separators show as thin dividers. Switches the "
+"Glass Plasma theme to a variant with no panel background, if Glass is your "
+"theme."
+msgstr ""
+"«Острова» делят док на отдельные плавающие капсулы. Щёлкните по доку правой "
+"кнопкой и выберите «Добавить разделитель», чтобы разделить капсулу; "
+"перетащите разделитель, чтобы сдвинуть промежуток; щёлкните по нему правой "
+"кнопкой, чтобы убрать. В режиме «Панель» разделители выглядят как тонкие "
+"линии. Переключает тему Plasma «Glass» на вариант без фона панели, если "
+"используется «Glass»."
 
 #: package/contents/ui/configAppearance.qml:53
 msgid "Bar"
@@ -350,8 +367,12 @@ msgid "Theme"
 msgstr "Тема"
 
 #: package/contents/ui/configAppearance.qml:69
-msgid "Ticked: the dock uses your system's accent color and the color picker below is locked. Unticked: pick the dock's own accent color."
-msgstr "Отмечено: док использует системный цвет акцента, а выбор цвета ниже заблокирован. Не отмечено: выберите собственный цвет акцента дока."
+msgid ""
+"Ticked: the dock uses your system's accent color and the color picker below "
+"is locked. Unticked: pick the dock's own accent color."
+msgstr ""
+"Отмечено: док использует системный цвет акцента, а выбор цвета ниже "
+"заблокирован. Не отмечено: выберите собственный цвет акцента дока."
 
 #: package/contents/ui/configAppearance.qml:71
 msgid "Sync with system theme"
@@ -362,8 +383,12 @@ msgid "Dock surfaces"
 msgstr "Поверхности дока"
 
 #: package/contents/ui/configAppearance.qml:78
-msgid "Washes the dock's tiles, bar and islands with the accent color. Unticked keeps the plain glass; buttons and highlights still use the accent."
-msgstr "Подкрашивает плитки, панель и острова дока акцентным цветом. Без отметки остаётся обычное стекло; кнопки и выделения всё равно используют акцент."
+msgid ""
+"Washes the dock's tiles, bar and islands with the accent color. Unticked "
+"keeps the plain glass; buttons and highlights still use the accent."
+msgstr ""
+"Подкрашивает плитки, панель и острова дока акцентным цветом. Без отметки "
+"остаётся обычное стекло; кнопки и выделения всё равно используют акцент."
 
 #: package/contents/ui/configAppearance.qml:80
 msgid "Tint dock with the accent"
@@ -378,8 +403,10 @@ msgid "Locked while synced with the system theme."
 msgstr "Заблокировано, пока включена синхронизация с системной темой."
 
 #: package/contents/ui/configAppearance.qml:88
-msgid "Colors the dock's buttons and highlights. Reset follows your Plasma theme."
-msgstr "Задаёт цвет кнопок и выделений дока. «Сбросить» возвращает цвет темы Plasma."
+msgid ""
+"Colors the dock's buttons and highlights. Reset follows your Plasma theme."
+msgstr ""
+"Задаёт цвет кнопок и выделений дока. «Сбросить» возвращает цвет темы Plasma."
 
 #: package/contents/ui/configAppearance.qml:95
 msgid "Reset"
@@ -390,8 +417,12 @@ msgid "Day and night look"
 msgstr "Дневной и ночной вид"
 
 #: package/contents/ui/configAppearance.qml:105
-msgid "Switches the Plasma color scheme at sunrise and sunset. The times come from the weather location, so set one in the Weather settings."
-msgstr "Переключает цветовую схему Plasma на восходе и закате. Время берётся из местоположения для погоды, поэтому укажите его в настройках «Погода»."
+msgid ""
+"Switches the Plasma color scheme at sunrise and sunset. The times come from "
+"the weather location, so set one in the Weather settings."
+msgstr ""
+"Переключает цветовую схему Plasma на восходе и закате. Время берётся из "
+"местоположения для погоды, поэтому укажите его в настройках «Погода»."
 
 #: package/contents/ui/configAppearance.qml:108
 msgid "Schedule:"
@@ -462,16 +493,23 @@ msgid "Pinned apps"
 msgstr "Закреплённые приложения"
 
 #: package/contents/ui/configApps.qml:95
-msgid "Apps on the dock. Running apps get a dot underneath. Pins stay in step with the launcher's pinned apps."
-msgstr "Приложения в доке. У запущенных под значком точка. Закреплённые синхронизируются с закреплёнными в меню."
+msgid ""
+"Apps on the dock. Running apps get a dot underneath. Pins stay in step with "
+"the launcher's pinned apps."
+msgstr ""
+"Приложения в доке. У запущенных под значком точка. Закреплённые "
+"синхронизируются с закреплёнными в меню."
 
 #: package/contents/ui/configApps.qml:98
 msgid "Follow the Task Manager's pinned apps"
 msgstr "Как в закреплённых Диспетчера задач"
 
 #: package/contents/ui/configApps.qml:103
-msgid "Uses the first Task Manager in your panels. Falls back to your own list when there is none."
-msgstr "Использует первый «Диспетчер задач» на панелях. Если его нет — свой список."
+msgid ""
+"Uses the first Task Manager in your panels. Falls back to your own list when "
+"there is none."
+msgstr ""
+"Использует первый «Диспетчер задач» на панелях. Если его нет — свой список."
 
 #: package/contents/ui/configApps.qml:111
 msgid "Use my own list"
@@ -504,11 +542,17 @@ msgstr "Клавиатура"
 
 #: package/contents/ui/configApps.qml:162
 msgid "Meta+1 to Meta+9 open or switch to the pinned apps, in dock order."
-msgstr "Meta+1…Meta+9 открывают или переключают закреплённые приложения в порядке дока."
+msgstr ""
+"Meta+1…Meta+9 открывают или переключают закреплённые приложения в порядке "
+"дока."
 
 #: package/contents/ui/configApps.qml:167
-msgid "Provided by the Dockyard Shortcuts KWin script. Meta alone opens the launcher."
-msgstr "Работает через KWin-скрипт Dockyard Shortcuts. Одна клавиша Meta открывает меню."
+msgid ""
+"Provided by the Dockyard Shortcuts KWin script. Meta alone opens the "
+"launcher."
+msgstr ""
+"Работает через KWin-скрипт Dockyard Shortcuts. Одна клавиша Meta открывает "
+"меню."
 
 #: package/contents/ui/configApps.qml:176
 msgid "Shortcuts…"
@@ -623,7 +667,8 @@ msgstr "Вид плитки «Стили часов». Включите её в 
 
 #: package/contents/ui/configClock.qml:101
 msgid "This style shows the forecast. Set your location on the Weather page."
-msgstr "Этот стиль показывает прогноз. Укажите местоположение на странице «Погода»."
+msgstr ""
+"Этот стиль показывает прогноз. Укажите местоположение на странице «Погода»."
 
 #: package/contents/ui/configClock.qml:110
 #: package/contents/ui/configWidgets.qml:229 package/contents/ui/main.qml:924
@@ -633,8 +678,12 @@ msgid "World clocks"
 msgstr "Мировые часы"
 
 #: package/contents/ui/configClock.qml:111
-msgid "Used by the World clocks tile and the world clock styles. The tile shows the first three."
-msgstr "Используется плиткой «Мировые часы» и мировыми стилями часов. Плитка показывает первые три."
+msgid ""
+"Used by the World clocks tile and the world clock styles. The tile shows the "
+"first three."
+msgstr ""
+"Используется плиткой «Мировые часы» и мировыми стилями часов. Плитка "
+"показывает первые три."
 
 #: package/contents/ui/configClock.qml:117
 msgid "%1 (not supported)"
@@ -652,15 +701,21 @@ msgstr "Календарь"
 
 #: package/contents/ui/configClock.qml:125
 msgid "The Calendar tile shows your next event from either source, or both."
-msgstr "Плитка «Календарь» показывает ближайшее событие из любого источника или из обоих."
+msgstr ""
+"Плитка «Календарь» показывает ближайшее событие из любого источника или из "
+"обоих."
 
 #: package/contents/ui/configClock.qml:128
 msgid "Calendar feed:"
 msgstr "Лента календаря:"
 
 #: package/contents/ui/configClock.qml:129
-msgid "An iCal or webcal link (Google: Settings → Integrate calendar → Secret address), or a local .ics file."
-msgstr "Ссылка iCal или webcal (Google: «Настройки» → «Интеграция календаря» → «Секретный адрес») или локальный файл .ics."
+msgid ""
+"An iCal or webcal link (Google: Settings → Integrate calendar → Secret "
+"address), or a local .ics file."
+msgstr ""
+"Ссылка iCal или webcal (Google: «Настройки» → «Интеграция календаря» → "
+"«Секретный адрес») или локальный файл .ics."
 
 #: package/contents/ui/configClock.qml:137
 msgid "Browse…"
@@ -687,8 +742,12 @@ msgid "API key:"
 msgstr "Ключ API:"
 
 #: package/contents/ui/configClock.qml:169
-msgid "Plane → Profile settings → Personal access tokens. Stored in the Plasma config file."
-msgstr "Plane → «Настройки профиля» → «Личные токены доступа». Хранится в файле настроек Plasma."
+msgid ""
+"Plane → Profile settings → Personal access tokens. Stored in the Plasma "
+"config file."
+msgstr ""
+"Plane → «Настройки профиля» → «Личные токены доступа». Хранится в файле "
+"настроек Plasma."
 
 #: package/contents/ui/configClock.qml:181
 msgid "Choose a calendar file"
@@ -839,8 +898,12 @@ msgid "Widget looks"
 msgstr "Виды виджетов"
 
 #: package/contents/ui/configOptions.qml:124
-msgid "Pick how a widget is drawn. Each one is still a single widget you turn on in Widgets."
-msgstr "Выберите, как рисуется виджет. Это всё тот же один виджет, включаемый в «Виджетах»."
+msgid ""
+"Pick how a widget is drawn. Each one is still a single widget you turn on in "
+"Widgets."
+msgstr ""
+"Выберите, как рисуется виджет. Это всё тот же один виджет, включаемый в "
+"«Виджетах»."
 
 #: package/contents/ui/configOptions.qml:127
 msgid "Weather:"
@@ -872,8 +935,12 @@ msgid "Notifications"
 msgstr "Уведомления"
 
 #: package/contents/ui/configOptions.qml:153
-msgid "The dock runs Plasma's notification server, so apps can notify you without a Notifications widget in a panel."
-msgstr "Док запускает сервер уведомлений Plasma, поэтому приложения могут уведомлять вас без виджета «Уведомления» на панели."
+msgid ""
+"The dock runs Plasma's notification server, so apps can notify you without a "
+"Notifications widget in a panel."
+msgstr ""
+"Док запускает сервер уведомлений Plasma, поэтому приложения могут уведомлять "
+"вас без виджета «Уведомления» на панели."
 
 #: package/contents/ui/configOptions.qml:156
 msgid "Popups:"
@@ -888,8 +955,12 @@ msgid "Sensors"
 msgstr "Датчики"
 
 #: package/contents/ui/configOptions.qml:166
-msgid "How often the CPU, temperature, network and battery tiles update. Slower uses less power."
-msgstr "Как часто обновляются плитки ЦП, температуры, сети и батареи. Реже — меньше энергопотребления."
+msgid ""
+"How often the CPU, temperature, network and battery tiles update. Slower "
+"uses less power."
+msgstr ""
+"Как часто обновляются плитки ЦП, температуры, сети и батареи. Реже — меньше "
+"энергопотребления."
 
 #: package/contents/ui/configOptions.qml:169
 #: package/contents/ui/configOptions.qml:300
@@ -918,7 +989,8 @@ msgstr "Показывать телефоны, мыши и гарнитуры в
 
 #: package/contents/ui/configOptions.qml:204
 msgid "No battery found. Desktops without one can turn the Battery tile off."
-msgstr "Батарея не найдена. На компьютерах без неё плитку «Батарея» можно отключить."
+msgstr ""
+"Батарея не найдена. На компьютерах без неё плитку «Батарея» можно отключить."
 
 #: package/contents/ui/configOptions.qml:210
 msgid "Custom"
@@ -948,8 +1020,12 @@ msgid "Script output"
 msgstr "Вывод команды"
 
 #: package/contents/ui/configOptions.qml:249
-msgid "The tile runs a shell command as your user. It shows the first line of the output big and the second line small. Commands stop after 30 seconds."
-msgstr "Плитка выполняет команду оболочки от вашего имени. Первая строка вывода показывается крупно, вторая — мелко. Команды прерываются через 30 секунд."
+msgid ""
+"The tile runs a shell command as your user. It shows the first line of the "
+"output big and the second line small. Commands stop after 30 seconds."
+msgstr ""
+"Плитка выполняет команду оболочки от вашего имени. Первая строка вывода "
+"показывается крупно, вторая — мелко. Команды прерываются через 30 секунд."
 
 #: package/contents/ui/configOptions.qml:252
 msgid "Command:"
@@ -1032,8 +1108,15 @@ msgid "Setup %1"
 msgstr "Набор %1"
 
 #: package/contents/ui/configSetups.qml:88
-msgid "A setup opens its apps (or brings up the ones already running) and tiles them across the screen. Run one from the App Setups row of the Dashboard Start style. There, Save current turns the windows you have open into a setup."
-msgstr "Набор открывает приложения (или поднимает уже запущенные) и раскладывает их по экрану. Запускайте наборы из ряда «Наборы приложений» на дашборде. Там «Сохранить текущие» превращает открытые окна в набор."
+msgid ""
+"A setup opens its apps (or brings up the ones already running) and tiles "
+"them across the screen. Run one from the App Setups row of the Dashboard "
+"Start style. There, Save current turns the windows you have open into a "
+"setup."
+msgstr ""
+"Набор открывает приложения (или поднимает уже запущенные) и раскладывает их "
+"по экрану. Запускайте наборы из ряда «Наборы приложений» на дашборде. Там "
+"«Сохранить текущие» превращает открытые окна в набор."
 
 #: package/contents/ui/configSetups.qml:101
 msgid "Name:"
@@ -1045,8 +1128,10 @@ msgid "Layout:"
 msgstr "Раскладка:"
 
 #: package/contents/ui/configSetups.qml:117
-msgid "Saved window positions (%1 windows). Each one goes back to its own monitor."
-msgstr "Сохранённые позиции окон (%1 окон). Каждое возвращается на свой монитор."
+msgid ""
+"Saved window positions (%1 windows). Each one goes back to its own monitor."
+msgstr ""
+"Сохранённые позиции окон (%1 окон). Каждое возвращается на свой монитор."
 
 #: package/contents/ui/configSetups.qml:120
 msgid "Use a tiled layout"
@@ -1081,8 +1166,12 @@ msgid "Location"
 msgstr "Местоположение"
 
 #: package/contents/ui/configWeather.qml:69
-msgid "Used by the Weather tile, the Clock tile and the 7 days and Today clock styles."
-msgstr "Используется плитками «Погода» и «Часы», а также стилями «7 дней» и «Сегодня»."
+msgid ""
+"Used by the Weather tile, the Clock tile and the 7 days and Today clock "
+"styles."
+msgstr ""
+"Используется плитками «Погода» и «Часы», а также стилями «7 дней» и "
+"«Сегодня»."
 
 #: package/contents/ui/configWeather.qml:85
 msgid "No location set"
@@ -1157,8 +1246,12 @@ msgid "%1 of %2 on"
 msgstr "%1 из %2 включено"
 
 #: package/contents/ui/configWidgets.qml:163
-msgid "Turn widgets on to add them to the dock. Drag tiles on the dock to reorder them."
-msgstr "Включайте виджеты, чтобы добавить их в док. Перетаскивайте плитки в доке, чтобы менять порядок."
+msgid ""
+"Turn widgets on to add them to the dock. Drag tiles on the dock to reorder "
+"them."
+msgstr ""
+"Включайте виджеты, чтобы добавить их в док. Перетаскивайте плитки в доке, "
+"чтобы менять порядок."
 
 #: package/contents/ui/configWidgets.qml:171
 #: package/contents/ui/popups/GalleryPanel.qml:135
@@ -1706,7 +1799,8 @@ msgstr "Название"
 
 #: package/contents/ui/launcher/DashboardPanel.qml:412
 msgid "Opens Google Calendar with these filled in. Press Save there."
-msgstr "Откроет Google Календарь с заполненными полями. Нажмите там «Сохранить»."
+msgstr ""
+"Откроет Google Календарь с заполненными полями. Нажмите там «Сохранить»."
 
 #: package/contents/ui/launcher/DashboardPanel.qml:417
 #: package/contents/ui/modules/JobsModule.qml:146
@@ -1802,8 +1896,12 @@ msgid "%1 apps"
 msgstr "%1 прил."
 
 #: package/contents/ui/launcher/DashboardPanel.qml:1305
-msgid "Open the apps you want together, then Save current. Click a setup later to start and tile them."
-msgstr "Откройте нужные приложения и нажмите «Сохранить текущие». Позже щёлкните набор, чтобы запустить и разложить их."
+msgid ""
+"Open the apps you want together, then Save current. Click a setup later to "
+"start and tile them."
+msgstr ""
+"Откройте нужные приложения и нажмите «Сохранить текущие». Позже щёлкните "
+"набор, чтобы запустить и разложить их."
 
 #: package/contents/ui/launcher/DashboardPanel.qml:1356
 msgid "Pick up where you left off"
@@ -1889,7 +1987,7 @@ msgstr "Выключить…"
 
 #: package/contents/ui/launcher/LauncherPanel.qml:635
 msgid "Search apps or type a sum"
-msgstr "Поиск приложений или сумма"
+msgstr "Поиск приложений или пример: 2+2"
 
 #: package/contents/ui/launcher/LauncherPanel.qml:697
 msgid "Show as list"
@@ -1908,8 +2006,8 @@ msgid "Enter copies the result"
 msgstr "Enter копирует результат"
 
 #: package/contents/ui/launcher/LauncherPanel.qml:809
-msgid "Continue"
-msgstr "Продолжить"
+msgid "Recent"
+msgstr "Недавнее"
 
 #: package/contents/ui/launcher/LauncherPanel.qml:819
 msgid "%1 · paused"
@@ -2432,7 +2530,6 @@ msgstr[0] "%1 событие"
 msgstr[1] "%1 события"
 msgstr[2] "%1 событий"
 
-
 #: package/contents/ui/popups/CalendarPanel.qml:390
 msgid "Add a calendar in the widget settings, Calendar."
 msgstr "Добавьте календарь в настройках виджета «Календарь»."
@@ -2569,7 +2666,6 @@ msgstr[0] "%1 слово"
 msgstr[1] "%1 слова"
 msgstr[2] "%1 слов"
 
-
 #: package/contents/ui/popups/NotesPanel.qml:197
 msgid "Undo"
 msgstr "Отменить"
@@ -2588,8 +2684,11 @@ msgid "Notification settings"
 msgstr "Настройки уведомлений"
 
 #: package/contents/ui/popups/NotificationsPanel.qml:95
-msgid "Another program owns the notification server, so notifications go there instead."
-msgstr "Сервер уведомлений занят другой программой, поэтому уведомления идут туда."
+msgid ""
+"Another program owns the notification server, so notifications go there "
+"instead."
+msgstr ""
+"Сервер уведомлений занят другой программой, поэтому уведомления идут туда."
 
 #: package/contents/ui/popups/NotificationsPanel.qml:148
 msgid "No notifications"
@@ -2698,3 +2797,6 @@ msgstr "Ниже"
 #: package/contents/ui/settings/StringListEditor.qml:162
 msgid "Add"
 msgstr "Добавить"
+
+#~ msgid "Continue"
+#~ msgstr "Продолжить"
