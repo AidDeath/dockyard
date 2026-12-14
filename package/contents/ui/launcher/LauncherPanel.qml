@@ -195,6 +195,19 @@ Item {
         showRecentFolders: false
         appletInterface: panel.applet
         Component.onCompleted: refresh()
+
+        // A category can hold sub-menus of its own (Wine > Programs > AnyDesk). A flat
+        // child model inlines them, so the grid shows every app the category contains
+        // instead of one dead row per sub-menu.
+        function flattenCategories() {
+            for (let i = 0; i < count; i++) {
+                const m = modelForRow(i);
+                if (m && m.flat !== true)
+                    m.flat = true;
+            }
+        }
+        onRefreshed: Qt.callLater(flattenCategories)
+        onCountChanged: Qt.callLater(flattenCategories)
     }
     Kicker.SimpleFavoritesModel {
         id: favs
