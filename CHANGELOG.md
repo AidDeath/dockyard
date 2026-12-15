@@ -41,6 +41,7 @@ Notable changes to Dockyard. Newest first.
 
 ### Changed
 
+- The dock's pinned apps and the launcher's pinned apps are now two independent lists: pinning, unpinning or reordering in one no longer changes the other, and the dock's list on the Apps settings page only edits the dock.
 - The Notes tile keeps several notes. The popup shows a chip per note, a button for a new one and a delete button. The tile shows the selected note and a count when there is more than one. An old single note becomes the first note (`notesJson`, `notesCurrent`).
 - The Todos popup lists every todo, open ones first and a Completed section below. Tap the circle to complete or restore a todo, and the bin button to delete it. The list scrolls when long.
 - The Todos tile fits its header and two rows inside the tile height, so long text or tall fonts no longer run past the bottom.

@@ -183,14 +183,12 @@ Item {
     }
 
     // ---- right-click menus ----
-    // Pinned app: unpin (the dock's app row follows, as in the launcher).
+    // Pinned app: unpin. The dock's icons are a separate list and stay as they are.
     property string pinMenuId: ""
     function unpinApp(id) {
         if (id === "")
             return;
         Plasmoid.configuration.launcherFavorites = favList.filter(f => f !== id).join(",");
-        const docked = cfg.appLaunchers.split(",").map(s => s.trim()).filter(s => s !== "");
-        Plasmoid.configuration.appLaunchers = docked.filter(d => d !== id).join(",");
     }
     PlasmaExtras.Menu {
         id: pinMenu

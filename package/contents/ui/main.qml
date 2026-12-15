@@ -1397,21 +1397,12 @@ PlasmoidItem {
                         Plasmoid.configuration.appLaunchers = (pinned
                             ? (current.indexOf(id) >= 0 ? current : current.concat([id]))
                             : current.filter(item => item !== id)).join(",");
-                        const favs = root.cfg.launcherFavorites.split(",").map(s => s.trim()).filter(s => s !== "");
-                        Plasmoid.configuration.launcherFavorites = pinned
-                            ? (favs.indexOf(id) >= 0 ? favs : favs.concat([id])).join(",")
-                            : favs.filter(f => f !== id).join(",");
                     }
                     onMoved: {
                         // A drag only sticks when the list is ours; the Task Manager owns its own.
-                        if (!root.launchersFromTaskManager) {
-                            const docked = tasksLoader.item.launcherList;
-                            Plasmoid.configuration.appLaunchers = docked.join(",");
-                            // Same order in the launcher's pins; pins not on the dock keep their place after.
-                            const favs = root.cfg.launcherFavorites.split(",").map(s => s.trim()).filter(s => s !== "");
-                            const rest = favs.filter(f => docked.indexOf(f) < 0);
-                            Plasmoid.configuration.launcherFavorites = docked.concat(rest).join(",");
-                        }
+                        // Only the dock's own list; the launcher's pins keep their order.
+                        if (!root.launchersFromTaskManager)
+                            Plasmoid.configuration.appLaunchers = tasksLoader.item.launcherList.join(",");
                     }
                 }
                 Modules.WeatherModule {

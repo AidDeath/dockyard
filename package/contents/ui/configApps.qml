@@ -45,14 +45,9 @@ KCM.SimpleKCM {
             return t;
         return "applications:" + (t.endsWith(".desktop") ? t : t + ".desktop");
     }
-    // Same rule as the dock's drag-reorder: dock order first in the launcher's pins,
-    // other pins kept after; an app removed from the dock is unpinned in the launcher too.
+    // The dock's list is set here; the launcher's pins are a separate list.
     function setDockApps(value) {
-        const before = split(cfg_appLaunchers), docked = split(value);
-        const removed = before.filter(id => docked.indexOf(id) < 0);
-        const rest = split(cfg_launcherFavorites).filter(id => docked.indexOf(id) < 0 && removed.indexOf(id) < 0);
-        cfg_appLaunchers = docked.join(",");
-        cfg_launcherFavorites = docked.concat(rest).join(",");
+        cfg_appLaunchers = split(value).join(",");
     }
 
     ColumnLayout {
@@ -92,7 +87,7 @@ KCM.SimpleKCM {
 
         Card {
             title: i18n("Pinned apps")
-            subtitle: i18n("Apps on the dock. Running apps get a dot underneath. Pins stay in step with the launcher's pinned apps.")
+            subtitle: i18n("Apps on the dock. Running apps get a dot underneath.")
 
             QQC2.RadioButton {
                 text: i18n("Follow the Task Manager's pinned apps")
@@ -122,7 +117,7 @@ KCM.SimpleKCM {
                 labelFor: id => page.appName(id)
                 normalize: t => page.normalizeLauncher(t)
                 placeholder: i18n("Desktop file name, e.g. firefox or org.kde.kate")
-                emptyText: i18n("No pinned apps. Pin apps from the launcher or add one below.")
+                emptyText: i18n("No pinned apps. Add one below.")
             }
             QQC2.Label {
                 text: i18n("Drop a .desktop file on the dock's apps to pin it.")

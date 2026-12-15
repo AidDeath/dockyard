@@ -136,21 +136,14 @@ Item {
         if (best)
             best.searchHit = true;
     }
+    // The launcher's pins are its own list; the dock's icons are set separately.
     function pin(id) {
         if (id === "" || favList.indexOf(id) >= 0)
             return;
         Plasmoid.configuration.launcherFavorites = favList.concat([id]).join(",");
-        setDockPinned(id, true);
     }
     function unpin(id) {
         Plasmoid.configuration.launcherFavorites = favList.filter(f => f !== id).join(",");
-        setDockPinned(id, false);
-    }
-    // Keep the dock's app row in step with the launcher's pins.
-    function setDockPinned(id, on) {
-        const docked = cfg.appLaunchers.split(",").map(s => s.trim()).filter(s => s !== "");
-        const next = on ? (docked.indexOf(id) >= 0 ? docked : docked.concat([id])) : docked.filter(d => d !== id);
-        Plasmoid.configuration.appLaunchers = next.join(",");
     }
     function close() {
         panel.closeRequested();
