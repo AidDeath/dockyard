@@ -17,6 +17,8 @@ KCM.SimpleKCM {
     property alias cfg_planeUrl: planeUrl.text
     property alias cfg_planeWorkspace: planeWorkspace.text
     property alias cfg_planeApiKey: planeApiKey.text
+    property alias cfg_dayProgressStart: dayStart.text
+    property alias cfg_dayProgressEnd: dayEnd.text
 
     readonly property var clockStyles: [
         { value: "digital", text: i18n("Digital"), hint: i18n("Seconds and date") },
@@ -103,6 +105,36 @@ KCM.SimpleKCM {
                 opacity: 0.7
                 wrapMode: Text.Wrap
                 Layout.fillWidth: true
+            }
+        }
+
+        Card {
+            title: i18n("Day progress")
+            subtitle: i18n("The time window the Day progress tile counts as the day. Leave 00:00 to 24:00 for the whole day.")
+
+            FormRow {
+                label: i18n("From:")
+                QQC2.TextField {
+                    id: dayStart
+                    Layout.fillWidth: true
+                    placeholderText: "00:00"
+                    inputMethodHints: Qt.ImhTime
+                    validator: RegularExpressionValidator {
+                        regularExpression: /([01]?[0-9]|2[0-3]):[0-5][0-9]/
+                    }
+                }
+            }
+            FormRow {
+                label: i18n("To:")
+                QQC2.TextField {
+                    id: dayEnd
+                    Layout.fillWidth: true
+                    placeholderText: "24:00"
+                    inputMethodHints: Qt.ImhTime
+                    validator: RegularExpressionValidator {
+                        regularExpression: /(([01]?[0-9]|2[0-3]):[0-5][0-9]|24:00)/
+                    }
+                }
             }
         }
 

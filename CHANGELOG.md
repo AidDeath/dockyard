@@ -6,6 +6,7 @@ Notable changes to Dockyard. Newest first.
 
 ### Added
 
+- Day progress takes a time window (Settings > Clock & Calendar, From/To): the tile counts the day between those times, 00:00 to 24:00 by default. Before the start it reads 0% and after the end 100%.
 - Drag an app out of the launcher onto the dock to pin it. The drag carries the app's `.desktop` (`text/uri-list`), and while the dock follows the Task Manager the pin is written to that applet too, so the next launcher poll keeps it.
 - Russian translation of the dock, the launcher and the widget settings pages. Translations live in `po/` and are compiled into the package (`package/contents/locale/<lang>/LC_MESSAGES/`); `Messages.sh` extracts the strings with `xgettext`, `install.sh` and `build-plasmoid.sh` run `build-translations.sh`. The Settings app (`settings/`) is not translated yet.
 - Dashboard right-click menus: a pinned app offers Open and Unpin (the dock's app row follows), an App Setup offers Run, Rename and Delete, a recent file offers Open, Open containing folder, Copy path and Remove from recent, and the Continue listening card offers Play or Pause, Next, Previous and Open player. Left-clicking that card's art or title brings the player forward.

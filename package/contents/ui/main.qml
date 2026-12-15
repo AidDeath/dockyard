@@ -1696,6 +1696,8 @@ PlasmoidItem {
                     visible: root.cfg.showDayProgress
                     kind: "day"
                     now: root.now
+                    dayStart: root.cfg.dayProgressStart
+                    dayEnd: root.cfg.dayProgressEnd
                     onClicked: src => root.togglePopup("progress", src)
                 }
                 Modules.ProgressModule {
@@ -2208,8 +2210,8 @@ PlasmoidItem {
                 required property var modelData
                 visible: modelData.show
                 label: modelData.label + " · " + Progress.caption(modelData.kind, root.now)
-                value: Math.floor(Progress.fraction(modelData.kind, root.now) * 100) + "%"
-                progress: Progress.fraction(modelData.kind, root.now) * 100
+                value: Math.floor(Progress.fraction(modelData.kind, root.now, root.cfg.dayProgressStart, root.cfg.dayProgressEnd) * 100) + "%"
+                progress: Progress.fraction(modelData.kind, root.now, root.cfg.dayProgressStart, root.cfg.dayProgressEnd) * 100
             }
         }
 

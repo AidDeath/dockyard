@@ -185,6 +185,13 @@
         <entry name="showDayProgress" type="Bool">
             <default>false</default>
         </entry>
+        <!-- The window Day progress counts as the day, "HH:MM". 00:00-24:00 is the whole day. -->
+        <entry name="dayProgressStart" type="String">
+            <default>00:00</default>
+        </entry>
+        <entry name="dayProgressEnd" type="String">
+            <default>24:00</default>
+        </entry>
         <entry name="showYearProgress" type="Bool">
             <default>false</default>
         </entry>

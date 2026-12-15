@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Dockyard 0.2.0\n"
 "Report-Msgid-Bugs-To: https://github.com/aryansoni57/dockyard/issues\n"
-"POT-Creation-Date: 2026-12-14 15:20+0300\n"
+"POT-Creation-Date: 2026-12-15 09:43+0300\n"
 "PO-Revision-Date: 2026-12-14 12:34+0300\n"
 "Last-Translator: AidDeath <aiddeath@users.noreply.github.com>\n"
 "Language-Team: Russian <kde-i18n-doc@kde.org>\n"
@@ -111,7 +111,7 @@ msgstr "Профиль питания"
 
 #: package/contents/ui/components/PowerFlyout.qml:211
 #: package/contents/ui/configOptions.qml:192
-#: package/contents/ui/configWidgets.qml:258 package/contents/ui/main.qml:1753
+#: package/contents/ui/configWidgets.qml:258 package/contents/ui/main.qml:1755
 #: package/contents/ui/popups/GalleryPanel.qml:41
 msgid "Battery"
 msgstr "Батарея"
@@ -494,9 +494,10 @@ msgstr "Закреплённые приложения"
 
 #: package/contents/ui/configApps.qml:90
 msgid "Apps on the dock. Running apps get a dot underneath."
-msgstr "Приложения в доке. У запущенных под значком точка."
-"Приложения в доке. У запущенных под значком точка. Закреплённые "
-"синхронизируются с закреплёнными в меню."
+msgstr ""
+"Приложения в доке. У запущенных под значком точка.Приложения в доке. У "
+"запущенных под значком точка. Закреплённые синхронизируются с закреплёнными "
+"в меню."
 
 #: package/contents/ui/configApps.qml:93
 msgid "Follow the Task Manager's pinned apps"
@@ -556,87 +557,87 @@ msgstr ""
 msgid "Shortcuts…"
 msgstr "Сочетания клавиш…"
 
-#: package/contents/ui/configClock.qml:22
+#: package/contents/ui/configClock.qml:24
 msgid "Digital"
 msgstr "Цифровые"
 
-#: package/contents/ui/configClock.qml:22
+#: package/contents/ui/configClock.qml:24
 msgid "Seconds and date"
 msgstr "Секунды и дата"
 
-#: package/contents/ui/configClock.qml:23
+#: package/contents/ui/configClock.qml:25
 msgid "Flip"
 msgstr "Флип"
 
-#: package/contents/ui/configClock.qml:23
+#: package/contents/ui/configClock.qml:25
 msgid "Split-flap digits"
 msgstr "Перекидные цифры"
 
-#: package/contents/ui/configClock.qml:24
+#: package/contents/ui/configClock.qml:26
 msgid "Segment"
 msgstr "Сегменты"
 
-#: package/contents/ui/configClock.qml:24
+#: package/contents/ui/configClock.qml:26
 msgid "Seven-segment display"
 msgstr "Семисегментный индикатор"
 
-#: package/contents/ui/configClock.qml:25
+#: package/contents/ui/configClock.qml:27
 msgid "Analog classic"
 msgstr "Аналоговые классические"
 
-#: package/contents/ui/configClock.qml:25
+#: package/contents/ui/configClock.qml:27
 msgid "Light face"
 msgstr "Светлый циферблат"
 
-#: package/contents/ui/configClock.qml:26
+#: package/contents/ui/configClock.qml:28
 msgid "Analog dark"
 msgstr "Аналоговые тёмные"
 
-#: package/contents/ui/configClock.qml:26
+#: package/contents/ui/configClock.qml:28
 msgid "Dark face"
 msgstr "Тёмный циферблат"
 
-#: package/contents/ui/configClock.qml:27
+#: package/contents/ui/configClock.qml:29
 msgid "Analog minimal"
 msgstr "Аналоговые минимальные"
 
-#: package/contents/ui/configClock.qml:27
+#: package/contents/ui/configClock.qml:29
 msgid "Hands only"
 msgstr "Только стрелки"
 
-#: package/contents/ui/configClock.qml:28
+#: package/contents/ui/configClock.qml:30
 msgid "World analog"
 msgstr "Мировые аналоговые"
 
-#: package/contents/ui/configClock.qml:28
+#: package/contents/ui/configClock.qml:30
 msgid "A face per time zone"
 msgstr "Свой циферблат для каждого часового пояса"
 
-#: package/contents/ui/configClock.qml:29
+#: package/contents/ui/configClock.qml:31
 msgid "World list"
 msgstr "Мировой список"
 
-#: package/contents/ui/configClock.qml:29
+#: package/contents/ui/configClock.qml:31
 msgid "Zones as rows"
 msgstr "Пояса строками"
 
-#: package/contents/ui/configClock.qml:30
+#: package/contents/ui/configClock.qml:32
 msgid "World time"
 msgstr "Мировое время"
 
-#: package/contents/ui/configClock.qml:30
+#: package/contents/ui/configClock.qml:32
 msgid "First zone only"
 msgstr "Только первый пояс"
 
-#: package/contents/ui/configClock.qml:31
+#: package/contents/ui/configClock.qml:33
 msgid "7 days"
 msgstr "7 дней"
 
-#: package/contents/ui/configClock.qml:31
+#: package/contents/ui/configClock.qml:33
 msgid "Forecast for the week"
 msgstr "Прогноз на неделю"
 
-#: package/contents/ui/configClock.qml:32
+#: package/contents/ui/configClock.qml:34
 #: package/contents/ui/launcher/DashboardPanel.qml:848
 #: package/contents/ui/launcher/DashboardPanel.qml:914
 #: package/contents/ui/modules/ClockStylesModule.qml:116
@@ -647,35 +648,53 @@ msgstr "Прогноз на неделю"
 msgid "Today"
 msgstr "Сегодня"
 
-#: package/contents/ui/configClock.qml:32
+#: package/contents/ui/configClock.qml:34
 msgid "Date and forecast"
 msgstr "Дата и прогноз"
 
-#: package/contents/ui/configClock.qml:43
+#: package/contents/ui/configClock.qml:45
 msgid "%1  (UTC%2%3)"
 msgstr "%1  (UTC%2%3)"
 
-#: package/contents/ui/configClock.qml:50
+#: package/contents/ui/configClock.qml:52
 msgid "Clock style"
 msgstr "Стиль часов"
 
-#: package/contents/ui/configClock.qml:51
+#: package/contents/ui/configClock.qml:53
 msgid "Look of the Clock styles tile. Turn the tile on in Widgets."
 msgstr "Вид плитки «Стили часов». Включите её в «Виджетах»."
 
-#: package/contents/ui/configClock.qml:101
+#: package/contents/ui/configClock.qml:103
 msgid "This style shows the forecast. Set your location on the Weather page."
 msgstr ""
 "Этот стиль показывает прогноз. Укажите местоположение на странице «Погода»."
 
-#: package/contents/ui/configClock.qml:110
+#: package/contents/ui/configClock.qml:112
+#: package/contents/ui/configWidgets.qml:230
+#: package/contents/ui/popups/GalleryPanel.qml:28
+msgid "Day progress"
+msgstr "Прогресс дня"
+
+#: package/contents/ui/configClock.qml:113
+msgid "The time window the Day progress tile counts as the day. Leave 00:00 to 24:00 for the whole day."
+msgstr "Временное окно, которое плитка «Прогресс дня» считает днём. Оставьте 00:00–24:00 для целых суток."
+
+#: package/contents/ui/configClock.qml:116
+msgid "From:"
+msgstr "С:"
+
+#: package/contents/ui/configClock.qml:128
+msgid "To:"
+msgstr "До:"
+
+#: package/contents/ui/configClock.qml:142
 #: package/contents/ui/configWidgets.qml:229 package/contents/ui/main.qml:937
-#: package/contents/ui/main.qml:2218
+#: package/contents/ui/main.qml:2220
 #: package/contents/ui/popups/GalleryPanel.qml:27
 msgid "World clocks"
 msgstr "Мировые часы"
 
-#: package/contents/ui/configClock.qml:111
+#: package/contents/ui/configClock.qml:143
 msgid ""
 "Used by the World clocks tile and the world clock styles. The tile shows the "
 "first three."
@@ -683,31 +702,31 @@ msgstr ""
 "Используется плиткой «Мировые часы» и мировыми стилями часов. Плитка "
 "показывает первые три."
 
-#: package/contents/ui/configClock.qml:117
+#: package/contents/ui/configClock.qml:149
 msgid "%1 (not supported)"
 msgstr "%1 (не поддерживается)"
 
-#: package/contents/ui/configClock.qml:119
+#: package/contents/ui/configClock.qml:151
 msgid "No time zones yet."
 msgstr "Часовые пояса не добавлены."
 
-#: package/contents/ui/configClock.qml:124 package/contents/ui/main.qml:936
-#: package/contents/ui/main.qml:1723
+#: package/contents/ui/configClock.qml:156 package/contents/ui/main.qml:936
+#: package/contents/ui/main.qml:1725
 #: package/contents/ui/popups/GalleryPanel.qml:26
 msgid "Calendar"
 msgstr "Календарь"
 
-#: package/contents/ui/configClock.qml:125
+#: package/contents/ui/configClock.qml:157
 msgid "The Calendar tile shows your next event from either source, or both."
 msgstr ""
 "Плитка «Календарь» показывает ближайшее событие из любого источника или из "
 "обоих."
 
-#: package/contents/ui/configClock.qml:128
+#: package/contents/ui/configClock.qml:160
 msgid "Calendar feed:"
 msgstr "Лента календаря:"
 
-#: package/contents/ui/configClock.qml:129
+#: package/contents/ui/configClock.qml:161
 msgid ""
 "An iCal or webcal link (Google: Settings → Integrate calendar → Secret "
 "address), or a local .ics file."
@@ -715,31 +734,31 @@ msgstr ""
 "Ссылка iCal или webcal (Google: «Настройки» → «Интеграция календаря» → "
 "«Секретный адрес») или локальный файл .ics."
 
-#: package/contents/ui/configClock.qml:137
+#: package/contents/ui/configClock.qml:169
 msgid "Browse…"
 msgstr "Обзор…"
 
-#: package/contents/ui/configClock.qml:147
+#: package/contents/ui/configClock.qml:179
 msgid "Plane issues assigned to you with a due date"
 msgstr "Задачи Plane, назначенные вам, со сроком"
 
-#: package/contents/ui/configClock.qml:151
+#: package/contents/ui/configClock.qml:183
 msgid "Server:"
 msgstr "Сервер:"
 
-#: package/contents/ui/configClock.qml:152
+#: package/contents/ui/configClock.qml:184
 msgid "Change only for a self-hosted Plane."
 msgstr "Меняйте только для собственного сервера Plane."
 
-#: package/contents/ui/configClock.qml:160
+#: package/contents/ui/configClock.qml:192
 msgid "Workspace slug:"
 msgstr "Идентификатор рабочей области:"
 
-#: package/contents/ui/configClock.qml:168
+#: package/contents/ui/configClock.qml:200
 msgid "API key:"
 msgstr "Ключ API:"
 
-#: package/contents/ui/configClock.qml:169
+#: package/contents/ui/configClock.qml:201
 msgid ""
 "Plane → Profile settings → Personal access tokens. Stored in the Plasma "
 "config file."
@@ -747,15 +766,15 @@ msgstr ""
 "Plane → «Настройки профиля» → «Личные токены доступа». Хранится в файле "
 "настроек Plasma."
 
-#: package/contents/ui/configClock.qml:181
+#: package/contents/ui/configClock.qml:213
 msgid "Choose a calendar file"
 msgstr "Выберите файл календаря"
 
-#: package/contents/ui/configClock.qml:182
+#: package/contents/ui/configClock.qml:214
 msgid "iCalendar files (*.ics)"
 msgstr "Файлы iCalendar (*.ics)"
 
-#: package/contents/ui/configClock.qml:182
+#: package/contents/ui/configClock.qml:214
 msgid "All files (*)"
 msgstr "Все файлы (*)"
 
@@ -1295,7 +1314,7 @@ msgid "Time with today’s weather"
 msgstr "Время с погодой на сегодня"
 
 #: package/contents/ui/configWidgets.qml:224 package/contents/ui/main.qml:935
-#: package/contents/ui/main.qml:1766 package/contents/ui/main.qml:1778
+#: package/contents/ui/main.qml:1768 package/contents/ui/main.qml:1780
 #: package/contents/ui/popups/GalleryPanel.qml:22
 msgid "Clock"
 msgstr "Часы"
@@ -1313,8 +1332,8 @@ msgstr "Погода"
 msgid "Weekday and date"
 msgstr "День недели и дата"
 
-#: package/contents/ui/configWidgets.qml:225 package/contents/ui/main.qml:1713
-#: package/contents/ui/main.qml:2183
+#: package/contents/ui/configWidgets.qml:225 package/contents/ui/main.qml:1715
+#: package/contents/ui/main.qml:2185
 #: package/contents/ui/popups/GalleryPanel.qml:23
 msgid "Date"
 msgstr "Дата"
@@ -1363,11 +1382,6 @@ msgstr "До трёх часовых поясов"
 #: package/contents/ui/popups/GalleryPanel.qml:28
 msgid "How much of today is gone"
 msgstr "Сколько прошло от сегодняшнего дня"
-
-#: package/contents/ui/configWidgets.qml:230
-#: package/contents/ui/popups/GalleryPanel.qml:28
-msgid "Day progress"
-msgstr "Прогресс дня"
 
 #: package/contents/ui/configWidgets.qml:231
 #: package/contents/ui/popups/GalleryPanel.qml:29
@@ -1602,7 +1616,7 @@ msgstr "Управление плеером или запуск Spotify"
 
 #: package/contents/ui/configWidgets.qml:274
 #: package/contents/ui/launcher/DashboardPanel.qml:1387
-#: package/contents/ui/main.qml:939 package/contents/ui/main.qml:2238
+#: package/contents/ui/main.qml:939 package/contents/ui/main.qml:2240
 #: package/contents/ui/popups/GalleryPanel.qml:51
 msgid "Now playing"
 msgstr "Сейчас играет"
@@ -1815,7 +1829,7 @@ msgstr "Д %1° · Н %2°"
 
 #: package/contents/ui/launcher/DashboardPanel.qml:770
 #: package/contents/ui/launcher/DashboardPanel.qml:898
-#: package/contents/ui/main.qml:2177
+#: package/contents/ui/main.qml:2179
 #: package/contents/ui/popups/WeatherPanel.qml:154
 msgid "Now"
 msgstr "Сейчас"
@@ -2083,7 +2097,7 @@ msgstr "Виджеты…"
 msgid "Task Manager"
 msgstr "Диспетчер задач"
 
-#: package/contents/ui/main.qml:938 package/contents/ui/main.qml:2199
+#: package/contents/ui/main.qml:938 package/contents/ui/main.qml:2201
 msgid "Progress"
 msgstr "Прогресс"
 
@@ -2175,31 +2189,31 @@ msgstr "Прогресс месяца"
 msgid "Day Progress"
 msgstr "Прогресс дня"
 
-#: package/contents/ui/main.qml:1703
+#: package/contents/ui/main.qml:1705
 msgid "Year Progress"
 msgstr "Прогресс года"
 
-#: package/contents/ui/main.qml:1743
+#: package/contents/ui/main.qml:1745
 msgid "Day Number"
 msgstr "Номер дня"
 
-#: package/contents/ui/main.qml:2149
+#: package/contents/ui/main.qml:2151
 msgid "Dock"
 msgstr "Док"
 
-#: package/contents/ui/main.qml:2173
+#: package/contents/ui/main.qml:2175
 msgid "Time"
 msgstr "Время"
 
-#: package/contents/ui/main.qml:2203
+#: package/contents/ui/main.qml:2205
 msgid "Day"
 msgstr "День"
 
-#: package/contents/ui/main.qml:2204
+#: package/contents/ui/main.qml:2206
 msgid "Month"
 msgstr "Месяц"
 
-#: package/contents/ui/main.qml:2205
+#: package/contents/ui/main.qml:2207
 msgid "Year"
 msgstr "Год"
 

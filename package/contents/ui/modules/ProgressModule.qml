@@ -12,6 +12,9 @@ Tile {
 
     property date now
     property string kind: "day" // month | day | year
+    // The time window the day progress counts ("HH:MM"); full day by default.
+    property string dayStart: "00:00"
+    property string dayEnd: "24:00"
 
     readonly property int cols: kind === "year" ? 13 : 10
     readonly property real inner: height - padding * 2
@@ -19,7 +22,7 @@ Tile {
     readonly property real pitch: Math.min(inner * 0.2, inner * 0.58 / rows)
 
     readonly property int total: Progress.total(kind, now)
-    readonly property real fraction: Progress.fraction(kind, now)
+    readonly property real fraction: Progress.fraction(kind, now, dayStart, dayEnd)
     readonly property int percent: Math.floor(fraction * 100)
     readonly property int filled: Math.round(fraction * total)
     readonly property string caption: Progress.caption(kind, now)
