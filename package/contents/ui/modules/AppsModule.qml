@@ -81,8 +81,38 @@ Item {
         return pinned;
     }
 
-    // Pointer x over the icon row, for the magnify effect; NaN when away.
-    property real pointerX: NaN
+    // Magnify is discrete: the icon under the pointer (nearest icon in the row) grows
+    // to hoverZoom, its immediate neighbours to neighborZoom, the rest stay at 1. It
+    // does not depend on where inside an icon the pointer sits.
+    readonly property real hoverZoom: 1.25
+    readonly property real neighborZoom: 1.125
+    property Item hoverTile: null
+    function updateHoverTile(x) {
+        if (!magnify || dragging) {
+            hoverTile = null;
+            return;
+        }
+        let best = null;
+        let bestD = Infinity;
+        for (const child of row.children) {
+            if (child.index === undefined || !child.visible)
+                continue;
+            const d = Math.abs(x - (child.x + child.width / 2));
+            if (d < bestD) {
+                bestD = d;
+                best = child;
+            }
+        }
+        if (best !== hoverTile)
+            hoverTile = best;
+    }
+    onDraggingChanged: {
+        if (dragging) {
+            hoverTile = null;
+        } else if (pointer.hovered) {
+            updateHoverTile(pointer.point.position.x - row.x);
+        }
+    }
     function launcherIdFor(url) {
         // The launcherList entry that matches this app, or "" when it is not pinned.
         const pos = tasks.launcherPosition(url);
@@ -735,13 +765,31 @@ Item {
     SlideOnMove {}
 
     readonly property real iconSize: Math.round(height * 0.8)
+    // Kirigami.Icon rounds its painted size down to a standard icon size and would
+    // jump 42 -> 32 -> 48 when grown, hiding the magnify animation. Keep Kirigami's
+    // rounding for the base icon size and render sharp at any size in between.
+    function roundedIconSize(size) {
+        if (size < 16)
+            return size;
+        if (size < 22)
+            return 16;
+        if (size < 32)
+            return 22;
+        if (size < 48)
+            return 32;
+        if (size < 64)
+            return 48;
+        return size;
+    }
+    readonly property real iconPx: roundedIconSize(iconSize)
 
     implicitWidth: row.implicitWidth
 
     HoverHandler {
+        id: pointer
         enabled: apps.magnify
-        onPointChanged: apps.pointerX = hovered && !apps.dragging ? point.position.x - row.x : NaN
-        onHoveredChanged: if (!hovered) apps.pointerX = NaN
+        onPointChanged: if (hovered) apps.updateHoverTile(point.position.x - row.x)
+        onHoveredChanged: if (!hovered) apps.hoverTile = null
     }
 
     // Drops between icons, or on an empty row: pin dropped .desktop files.
@@ -786,13 +834,15 @@ Item {
                     }
                 }
 
-                // 1 far from the pointer, up to 1.25 right under it. It grows from the centre,
-                // which keeps it inside the dock height.
+                // Discrete magnify: hovered icon at hoverZoom, its immediate neighbours
+                // at neighborZoom. Doesn't depend on the pointer position inside an icon.
                 readonly property real zoom: {
-                    if (!apps.magnify || isNaN(apps.pointerX))
+                    if (!apps.magnify || apps.dragging || apps.hoverTile === null)
                         return 1;
-                    const d = Math.abs(apps.pointerX - (x + width / 2)) / (apps.iconSize * 1.6);
-                    return 1 + 0.25 * Math.max(0, 1 - d * d);
+                    if (apps.hoverTile === app)
+                        return apps.hoverZoom;
+                    const pitch = apps.iconSize + Kirigami.Units.smallSpacing;
+                    return Math.abs(x - apps.hoverTile.x) <= pitch * 1.5 ? apps.neighborZoom : 1;
                 }
 
                 Rectangle {
@@ -820,16 +870,21 @@ Item {
                     // Grow by size, not by scale: scaling stretches the already rasterised
                     // pixmap and blurs it. Kirigami.Icon re-renders the icon at its
                     // width/height (SVG / themed sizes), so it stays sharp while hovering.
-                    width: Math.round(apps.iconSize * app.zoom)
+                    roundToIconSize: false
+                    property real grow: apps.iconPx * app.zoom
+                    width: Math.round(grow)
                     height: width
                     source: apps.iconReload ? "" : app.model.decoration
                     scale: reorder.active ? 1.12 : tap.pressed ? 0.94 : 1
                     opacity: reorder.active ? 0.8 : 1
 
-                    Behavior on scale {
-                        NumberAnimation { duration: 80 }
+                    Behavior on grow {
+                        NumberAnimation {
+                            duration: 120
+                            easing.type: Easing.OutCubic
+                        }
                     }
-                    Behavior on width {
+                    Behavior on scale {
                         NumberAnimation { duration: 80 }
                     }
                 }

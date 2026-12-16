@@ -63,7 +63,7 @@ Notable changes to Dockyard. Newest first.
 
 ### Fixed
 
-- App icons stay sharp while they grow under the pointer. Magnify used to scale the rasterised icon pixmap (`Item.scale`), which blurred it; it now changes the icon's width/height so Kirigami.Icon renders it at the larger size.
+- App icons grow sharply and smoothly under the pointer. Magnify used to scale the rasterised icon pixmap (`Item.scale`), which blurred it, and Kirigami.Icon's default icon-size rounding jumped 32 → 48 px. The icon is now rendered at its exact size (`roundToIconSize: false`), and magnify is discrete: the hovered icon is 1.25×, its two neighbours 1.125×, animated over 120 ms, independent of where inside an icon the pointer sits.
 - The Widgets… gallery opens while “Show Desktop” is active. The gallery window is mapped without focus then (the panel cannot take focus while the desktop is shown), so `hideOnWindowDeactivate` closed it before anyone saw it. Hiding now starts only after the popup has had focus, and the context menu opens it once the menu has closed.
 - Unpin from the dock's app menu works again. The item decided whether it was an unpin by also checking that the menu was open, but the menu is already closed when the click runs, so the click took the pin branch and nothing happened. The unpin also saves the new list from the setting instead of the model, which may not have applied the removal yet.
 - A category that holds sub-menus now lists every app it contains: the child models are flattened, so Wine shows AnyDesk (Wine > Programs > AnyDesk) and Games shows its sub-groups' games instead of a dead row per sub-menu that closed the launcher when clicked.
