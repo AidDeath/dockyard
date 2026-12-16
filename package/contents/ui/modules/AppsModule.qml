@@ -817,13 +817,19 @@ Item {
 
                 Kirigami.Icon {
                     anchors.centerIn: parent
-                    width: apps.iconSize
-                    height: apps.iconSize
+                    // Grow by size, not by scale: scaling stretches the already rasterised
+                    // pixmap and blurs it. Kirigami.Icon re-renders the icon at its
+                    // width/height (SVG / themed sizes), so it stays sharp while hovering.
+                    width: Math.round(apps.iconSize * app.zoom)
+                    height: width
                     source: apps.iconReload ? "" : app.model.decoration
-                    scale: (reorder.active ? 1.12 : tap.pressed ? 0.94 : 1) * app.zoom
+                    scale: reorder.active ? 1.12 : tap.pressed ? 0.94 : 1
                     opacity: reorder.active ? 0.8 : 1
 
                     Behavior on scale {
+                        NumberAnimation { duration: 80 }
+                    }
+                    Behavior on width {
                         NumberAnimation { duration: 80 }
                     }
                 }
