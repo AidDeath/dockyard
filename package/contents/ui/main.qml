@@ -786,7 +786,11 @@ PlasmoidItem {
         PlasmaCore.Action {
             text: i18n("Widgets…")
             icon.name: "view-app-grid"
-            onTriggered: root.togglePopup("gallery", root.dockItem)
+            // The context menu still holds the popup grab when an action runs, so the
+            // gallery would map without focus and hideOnWindowDeactivate would close it
+            // at once (visible with "Show Desktop", where the panel is not active either).
+            // Open it after the menu has closed.
+            onTriggered: Qt.callLater(() => root.togglePopup("gallery", root.dockItem))
         },
         PlasmaCore.Action {
             text: i18n("Task Manager")
@@ -1874,6 +1878,15 @@ PlasmoidItem {
         property double hiddenAt: 0
         property Item lastTile: null
 
+        // A popup that never gets focus (Show Desktop, a refused activation) would stay
+        // non-dismissable, so arm hide-on-deactivate shortly after it is shown anyway.
+        Timer {
+            id: armHide
+            interval: 300
+            onTriggered: if (dock.popup && dock.popup.visible)
+                dock.popup.hideOnWindowDeactivate = true
+        }
+
         function show(mode, tile) {
             if (lastTile === tile && Date.now() - hiddenAt < 250)
                 return true; // the tap that just dismissed it
@@ -1894,11 +1907,19 @@ PlasmoidItem {
             lastTile = tile;
             if (popup.visible && typeof popup.queuePositionUpdate === "function")
                 popup.queuePositionUpdate();
+            // Hide-on-deactivate only makes sense once the popup has actually had focus.
+            // With "Show Desktop" active the panel cannot take focus, so the popup maps
+            // without activation and would be closed at once; keep it open instead.
+            // A popup that is already active keeps it: switching tiles fires no
+            // onActiveChanged, so a false here would never be switched back on.
+            popup.hideOnWindowDeactivate = popup.visible && popup.active;
             popup.visible = true;
             popup.requestActivate();
+            armHide.restart();
             return true;
         }
         function hide() {
+            armHide.stop();
             if (popup)
                 popup.visible = false;
         }
@@ -1928,7 +1949,9 @@ PlasmoidItem {
                     : PlasmaCore.AppletPopup.AtScreenEdges | PlasmaCore.AppletPopup.AtPanelEdges
                 backgroundHints: (Plasmoid.containmentDisplayHints & PlasmaCore.Types.ContainmentPrefersOpaqueBackground) ? PlasmaCore.AppletPopup.SolidBackground : PlasmaCore.AppletPopup.StandardBackground
 
-                hideOnWindowDeactivate: true
+                hideOnWindowDeactivate: false
+                // Normal popup behaviour from the moment it can take focus.
+                onActiveChanged: if (active) hideOnWindowDeactivate = true
                 visible: false
                 // The window does not follow mainItem's size on its own (it stays 500x500).
                 width: mainItem.implicitWidth + leftPadding + rightPadding
