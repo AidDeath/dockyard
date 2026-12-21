@@ -14,6 +14,15 @@
 # system files or the config) are removed, unless --restore-look, --system or --purge add them.
 # Right-click the dock widget and choose Remove first, or it stays in your saved layout.
 set -uo pipefail
+
+# Everything here lives in your home and your user session. As root, $HOME is root's, so nothing
+# would be found, and systemctl --user and kpackagetool6 would talk to the wrong session.
+# The script calls sudo itself for the system files.
+if [ "$(id -u)" -eq 0 ]; then
+    echo "Do not run this with sudo. Run ./uninstall.sh as your own user; it asks for sudo only for the system files." >&2
+    exit 1
+fi
+
 cd "$(dirname "$0")"
 here="$(pwd)"
 

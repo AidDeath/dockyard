@@ -1372,6 +1372,7 @@ PlasmoidItem {
                     onClicked: src => root.mediaClick(src)
                 }
                 Modules.AppsModule {
+                    launchersLocked: root.launchersFromTaskManager
                     objectName: "apps"
                     Layout.column: root.colOf("apps")
                     Layout.fillHeight: true
@@ -1391,12 +1392,17 @@ PlasmoidItem {
                                 + (pinned ? "add" : "remove") + " " + root.shq(id));
                             return;
                         }
-                        // Build the list from the setting, not from the model: the model's
-                        // launcherList may not have applied the change yet.
+                        // Built from the setting, not from the model: its launcherList may
+                        // not have applied the change yet when this runs.
                         const current = root.appLaunchers;
-                        Plasmoid.configuration.appLaunchers = (pinned
+                        let next = pinned
                             ? (current.indexOf(id) >= 0 ? current : current.concat([id]))
-                            : current.filter(item => item !== id)).join(",");
+                            : current.filter(item => item !== id);
+                        // The config may hold another URL form of the same app, so nothing
+                        // matched: take the model's own list, which the unpin already changed.
+                        if (!pinned && next.length === current.length && tasksLoader.item)
+                            next = tasksLoader.item.launcherList;
+                        Plasmoid.configuration.appLaunchers = next.join(",");
                     }
                     onMoved: {
                         // A drag only sticks when the list is ours; the Task Manager owns its own.
@@ -1879,6 +1885,15 @@ PlasmoidItem {
         property double hiddenAt: 0
         property Item lastTile: null
 
+        // A popup that never gets focus (Show Desktop, a refused activation) would stay
+        // non-dismissable, so arm hide-on-deactivate shortly after it is shown anyway.
+        Timer {
+            id: armHide
+            interval: 300
+            onTriggered: if (dock.popup && dock.popup.visible)
+                dock.popup.hideOnWindowDeactivate = true
+        }
+
         function show(mode, tile) {
             if (lastTile === tile && Date.now() - hiddenAt < 250)
                 return true; // the tap that just dismissed it
@@ -1902,12 +1917,16 @@ PlasmoidItem {
             // Hide-on-deactivate only makes sense once the popup has actually had focus.
             // With "Show Desktop" active the panel cannot take focus, so the popup maps
             // without activation and would be closed at once; keep it open instead.
-            popup.hideOnWindowDeactivate = false;
+            // A popup that is already active keeps it: switching tiles fires no
+            // onActiveChanged, so a false here would never be switched back on.
+            popup.hideOnWindowDeactivate = popup.visible && popup.active;
             popup.visible = true;
             popup.requestActivate();
+            armHide.restart();
             return true;
         }
         function hide() {
+            armHide.stop();
             if (popup)
                 popup.visible = false;
         }
