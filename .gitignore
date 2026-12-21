@@ -5,3 +5,4 @@ mockups/kde-connect/
 __pycache__/
 *.pyc
 package/contents/locale/
+po/*~
